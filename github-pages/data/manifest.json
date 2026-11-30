@@ -1,8 +1,21 @@
 {
- "generated_at": "2026-11-29T07:00:05.017Z",
+ "generated_at": "2026-11-30T09:49:13.993Z",
  "schema_version": 1,
  "default_range": "all",
  "days": [
+  {
+   "date": "2026-11-30",
+   "status": "published",
+   "total": 24,
+   "crime_file": "2026-11-30_crime.json",
+   "downloads": [
+    "downloads/2026-11-30_crime.pdf",
+    "downloads/2026-11-30_infographic.png",
+    "downloads/2026-11-30_cyber.pdf",
+    "downloads/2026-11-30_infographic_cyber.png"
+   ],
+   "cyber_file": "2026-11-30_cyber.json"
+  },
   {
    "date": "2026-11-29",
    "status": "published",
