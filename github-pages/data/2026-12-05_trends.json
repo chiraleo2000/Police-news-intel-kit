@@ -1,0 +1,161 @@
+{
+ "baseline": "ok",
+ "window_days": 7,
+ "days_available": 6,
+ "by_crime_type": [
+  {
+   "type": "คดีชีวิต ร่างกาย และเพศ",
+   "today": 4,
+   "avg_prev_7d": 2.17,
+   "delta_pct": 84.6,
+   "surge": true
+  },
+  {
+   "type": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "today": 3,
+   "avg_prev_7d": 3.0,
+   "delta_pct": 0.0,
+   "surge": false
+  },
+  {
+   "type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "today": 2,
+   "avg_prev_7d": 2.5,
+   "delta_pct": -20.0,
+   "surge": false
+  },
+  {
+   "type": "ยาเสพติด",
+   "today": 2,
+   "avg_prev_7d": 2.83,
+   "delta_pct": -29.4,
+   "surge": false
+  },
+  {
+   "type": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "today": 2,
+   "avg_prev_7d": 2.17,
+   "delta_pct": -7.7,
+   "surge": false
+  },
+  {
+   "type": "คุ้มครองผู้บริโภคและสินค้าผิดกฎหมาย",
+   "today": 1,
+   "avg_prev_7d": 0.17,
+   "delta_pct": 500.0,
+   "surge": false
+  },
+  {
+   "type": "ค้ามนุษย์ แรงงานผิดกฎหมาย และคุ้มครองเด็ก",
+   "today": 1,
+   "avg_prev_7d": 0.67,
+   "delta_pct": 50.0,
+   "surge": false
+  },
+  {
+   "type": "ความปลอดภัยทางหลวงและการสกัดจับ",
+   "today": 1,
+   "avg_prev_7d": 0.5,
+   "delta_pct": 100.0,
+   "surge": false
+  },
+  {
+   "type": "คดีทรัพย์สิน",
+   "today": 1,
+   "avg_prev_7d": 1.33,
+   "delta_pct": -25.0,
+   "surge": false
+  },
+  {
+   "type": "สิ่งแวดล้อม ทรัพยากร และสัตว์ป่า",
+   "today": 1,
+   "avg_prev_7d": 0.83,
+   "delta_pct": 20.0,
+   "surge": false
+  }
+ ],
+ "by_mo": [
+  {
+   "mo": "บัญชีม้า/ซิมม้า",
+   "today": 2
+  },
+  {
+   "mo": "ลำเลียงยาเสพติด",
+   "today": 2
+  },
+  {
+   "mo": "สินค้า/ยาปลอม",
+   "today": 1
+  },
+  {
+   "mo": "แอบอ้างเจ้าหน้าที่รัฐ/ตำรวจ",
+   "today": 1
+  },
+  {
+   "mo": "ฟอกเงิน",
+   "today": 1
+  },
+  {
+   "mo": "แชร์ลูกโซ่",
+   "today": 1
+  },
+  {
+   "mo": "หลอกลงทุนหุ้น/ฟอเร็กซ์",
+   "today": 1
+  },
+  {
+   "mo": "ค้ามนุษย์บังคับกระทำผิด",
+   "today": 1
+  },
+  {
+   "mo": "หลอกรักออนไลน์",
+   "today": 1
+  },
+  {
+   "mo": "ข่มขู่ทางเพศ",
+   "today": 1
+  }
+ ],
+ "by_province": [
+  {
+   "province": "กรุงเทพมหานคร",
+   "today": 7,
+   "avg_prev_7d": 7.67
+  },
+  {
+   "province": "เชียงราย",
+   "today": 1,
+   "avg_prev_7d": 0.5
+  },
+  {
+   "province": "กาญจนบุรี",
+   "today": 1,
+   "avg_prev_7d": 0.17
+  },
+  {
+   "province": "สุพรรณบุรี",
+   "today": 1,
+   "avg_prev_7d": 0.67
+  },
+  {
+   "province": "ราชบุรี",
+   "today": 1,
+   "avg_prev_7d": 0.33
+  },
+  {
+   "province": "สุโขทัย",
+   "today": 1,
+   "avg_prev_7d": 0.17
+  },
+  {
+   "province": "นครปฐม",
+   "today": 1,
+   "avg_prev_7d": 0.17
+  },
+  {
+   "province": "สุราษฎร์ธานี",
+   "today": 1,
+   "avg_prev_7d": 0.5
+  }
+ ]
+}
