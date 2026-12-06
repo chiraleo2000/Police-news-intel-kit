@@ -1,0 +1,137 @@
+{
+ "baseline": "ok",
+ "window_days": 7,
+ "days_available": 6,
+ "by_crime_type": [
+  {
+   "type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "today": 2,
+   "avg_prev_7d": 2.33,
+   "delta_pct": -14.3,
+   "surge": false
+  },
+  {
+   "type": "ค้ามนุษย์ แรงงานผิดกฎหมาย และคุ้มครองเด็ก",
+   "today": 2,
+   "avg_prev_7d": 0.5,
+   "delta_pct": 300.0,
+   "surge": false
+  },
+  {
+   "type": "คดีทรัพย์สิน",
+   "today": 2,
+   "avg_prev_7d": 1.5,
+   "delta_pct": 33.3,
+   "surge": false
+  },
+  {
+   "type": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "today": 2,
+   "avg_prev_7d": 2.33,
+   "delta_pct": -14.3,
+   "surge": false
+  },
+  {
+   "type": "ความสงบเรียบร้อยและความมั่นคงภายใน",
+   "today": 2,
+   "avg_prev_7d": 0.5,
+   "delta_pct": 300.0,
+   "surge": false
+  },
+  {
+   "type": "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "today": 2,
+   "avg_prev_7d": 1.33,
+   "delta_pct": 50.0,
+   "surge": false
+  },
+  {
+   "type": "ยาเสพติด",
+   "today": 1,
+   "avg_prev_7d": 2.67,
+   "delta_pct": -62.5,
+   "surge": false
+  },
+  {
+   "type": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "today": 1,
+   "avg_prev_7d": 3.0,
+   "delta_pct": -66.7,
+   "surge": false
+  },
+  {
+   "type": "ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ",
+   "today": 1,
+   "avg_prev_7d": 0.67,
+   "delta_pct": 50.0,
+   "surge": false
+  },
+  {
+   "type": "คดีชีวิต ร่างกาย และเพศ",
+   "today": 1,
+   "avg_prev_7d": 2.5,
+   "delta_pct": -60.0,
+   "surge": false
+  }
+ ],
+ "by_mo": [
+  {
+   "mo": "คอลเซ็นเตอร์",
+   "today": 2
+  },
+  {
+   "mo": "ฟอกเงิน",
+   "today": 2
+  },
+  {
+   "mo": "ค้ามนุษย์บังคับกระทำผิด",
+   "today": 1
+  },
+  {
+   "mo": "ลำเลียงยาเสพติด",
+   "today": 1
+  }
+ ],
+ "by_province": [
+  {
+   "province": "กรุงเทพมหานคร",
+   "today": 4,
+   "avg_prev_7d": 7.5
+  },
+  {
+   "province": "นราธิวาส",
+   "today": 2,
+   "avg_prev_7d": 0.5
+  },
+  {
+   "province": "นนทบุรี",
+   "today": 2,
+   "avg_prev_7d": 0.5
+  },
+  {
+   "province": "สมุทรปราการ",
+   "today": 1,
+   "avg_prev_7d": 0.33
+  },
+  {
+   "province": "พระนครศรีอยุธยา",
+   "today": 1,
+   "avg_prev_7d": 0.0
+  },
+  {
+   "province": "นครราชสีมา",
+   "today": 1,
+   "avg_prev_7d": 0.83
+  },
+  {
+   "province": "ลพบุรี",
+   "today": 1,
+   "avg_prev_7d": 0.0
+  },
+  {
+   "province": "ปัตตานี",
+   "today": 1,
+   "avg_prev_7d": 0.0
+  }
+ ]
+}
