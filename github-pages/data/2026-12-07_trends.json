@@ -1,0 +1,130 @@
+{
+ "baseline": "ok",
+ "window_days": 7,
+ "days_available": 6,
+ "by_crime_type": [
+  {
+   "type": "ยาเสพติด",
+   "today": 4,
+   "avg_prev_7d": 2.67,
+   "delta_pct": 50.0,
+   "surge": true
+  },
+  {
+   "type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "today": 3,
+   "avg_prev_7d": 2.0,
+   "delta_pct": 50.0,
+   "surge": true
+  },
+  {
+   "type": "คดีชีวิต ร่างกาย และเพศ",
+   "today": 3,
+   "avg_prev_7d": 2.17,
+   "delta_pct": 38.5,
+   "surge": false
+  },
+  {
+   "type": "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "today": 3,
+   "avg_prev_7d": 1.67,
+   "delta_pct": 80.0,
+   "surge": true
+  },
+  {
+   "type": "อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "today": 1,
+   "avg_prev_7d": 0.33,
+   "delta_pct": 200.0,
+   "surge": false
+  },
+  {
+   "type": "คดีทรัพย์สิน",
+   "today": 1,
+   "avg_prev_7d": 1.5,
+   "delta_pct": -33.3,
+   "surge": false
+  },
+  {
+   "type": "คุ้มครองผู้บริโภคและสินค้าผิดกฎหมาย",
+   "today": 1,
+   "avg_prev_7d": 0.17,
+   "delta_pct": 500.0,
+   "surge": false
+  },
+  {
+   "type": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "today": 1,
+   "avg_prev_7d": 3.0,
+   "delta_pct": -66.7,
+   "surge": false
+  },
+  {
+   "type": "ความปลอดภัยทางหลวงและการสกัดจับ",
+   "today": 1,
+   "avg_prev_7d": 0.5,
+   "delta_pct": 100.0,
+   "surge": false
+  }
+ ],
+ "by_mo": [
+  {
+   "mo": "ลำเลียงยาเสพติด",
+   "today": 3
+  },
+  {
+   "mo": "ข่มขู่ทางเพศ",
+   "today": 1
+  },
+  {
+   "mo": "คอลเซ็นเตอร์",
+   "today": 1
+  },
+  {
+   "mo": "ลิงก์ปลอม/ฟิชชิง",
+   "today": 1
+  }
+ ],
+ "by_province": [
+  {
+   "province": "ชลบุรี",
+   "today": 4,
+   "avg_prev_7d": 0.67
+  },
+  {
+   "province": "กรุงเทพมหานคร",
+   "today": 3,
+   "avg_prev_7d": 6.67
+  },
+  {
+   "province": "สระแก้ว",
+   "today": 2,
+   "avg_prev_7d": 0.0
+  },
+  {
+   "province": "อำนาจเจริญ",
+   "today": 1,
+   "avg_prev_7d": 0.0
+  },
+  {
+   "province": "อุดรธานี",
+   "today": 1,
+   "avg_prev_7d": 0.33
+  },
+  {
+   "province": "ชุมพร",
+   "today": 1,
+   "avg_prev_7d": 0.0
+  },
+  {
+   "province": "สุราษฎร์ธานี",
+   "today": 1,
+   "avg_prev_7d": 0.33
+  },
+  {
+   "province": "เชียงใหม่",
+   "today": 1,
+   "avg_prev_7d": 0.17
+  }
+ ]
+}
