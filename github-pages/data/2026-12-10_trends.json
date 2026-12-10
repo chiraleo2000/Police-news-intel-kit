@@ -1,0 +1,149 @@
+{
+ "baseline": "ok",
+ "window_days": 7,
+ "days_available": 7,
+ "by_crime_type": [
+  {
+   "type": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "today": 5,
+   "avg_prev_7d": 2.0,
+   "delta_pct": 150.0,
+   "surge": true
+  },
+  {
+   "type": "ยาเสพติด",
+   "today": 4,
+   "avg_prev_7d": 3.14,
+   "delta_pct": 27.3,
+   "surge": false
+  },
+  {
+   "type": "คดีชีวิต ร่างกาย และเพศ",
+   "today": 3,
+   "avg_prev_7d": 3.29,
+   "delta_pct": -8.7,
+   "surge": false
+  },
+  {
+   "type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "today": 2,
+   "avg_prev_7d": 1.57,
+   "delta_pct": 27.3,
+   "surge": false
+  },
+  {
+   "type": "ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ",
+   "today": 1,
+   "avg_prev_7d": 0.71,
+   "delta_pct": 40.0,
+   "surge": false
+  },
+  {
+   "type": "พนันและบ่อนผิดกฎหมาย",
+   "today": 1,
+   "avg_prev_7d": 0.43,
+   "delta_pct": 133.3,
+   "surge": false
+  },
+  {
+   "type": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "today": 1,
+   "avg_prev_7d": 1.71,
+   "delta_pct": -41.7,
+   "surge": false
+  },
+  {
+   "type": "ความสงบเรียบร้อยและความมั่นคงภายใน",
+   "today": 1,
+   "avg_prev_7d": 0.43,
+   "delta_pct": 133.3,
+   "surge": false
+  },
+  {
+   "type": "คดีทรัพย์สิน",
+   "today": 1,
+   "avg_prev_7d": 1.43,
+   "delta_pct": -30.0,
+   "surge": false
+  },
+  {
+   "type": "อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "today": 1,
+   "avg_prev_7d": 0.29,
+   "delta_pct": 250.0,
+   "surge": false
+  }
+ ],
+ "by_mo": [
+  {
+   "mo": "ฟอกเงิน",
+   "today": 3
+  },
+  {
+   "mo": "ลำเลียงยาเสพติด",
+   "today": 2
+  },
+  {
+   "mo": "พนันออนไลน์",
+   "today": 2
+  },
+  {
+   "mo": "แอบอ้างเจ้าหน้าที่รัฐ/ตำรวจ",
+   "today": 1
+  },
+  {
+   "mo": "หลอกซื้อขายออนไลน์",
+   "today": 1
+  },
+  {
+   "mo": "บัญชีม้า/ซิมม้า",
+   "today": 1
+  },
+  {
+   "mo": "ศูนย์/แก๊งสแกมชายแดน",
+   "today": 1
+  }
+ ],
+ "by_province": [
+  {
+   "province": "กรุงเทพมหานคร",
+   "today": 11,
+   "avg_prev_7d": 5.86
+  },
+  {
+   "province": "นนทบุรี",
+   "today": 3,
+   "avg_prev_7d": 0.86
+  },
+  {
+   "province": "ชลบุรี",
+   "today": 1,
+   "avg_prev_7d": 1.29
+  },
+  {
+   "province": "ประจวบคีรีขันธ์",
+   "today": 1,
+   "avg_prev_7d": 0.14
+  },
+  {
+   "province": "ขอนแก่น",
+   "today": 1,
+   "avg_prev_7d": 0.0
+  },
+  {
+   "province": "ปทุมธานี",
+   "today": 1,
+   "avg_prev_7d": 0.0
+  },
+  {
+   "province": "สระแก้ว",
+   "today": 1,
+   "avg_prev_7d": 0.29
+  },
+  {
+   "province": "เชียงราย",
+   "today": 1,
+   "avg_prev_7d": 0.57
+  }
+ ]
+}
