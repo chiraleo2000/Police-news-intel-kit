@@ -1,0 +1,152 @@
+{
+ "baseline": "ok",
+ "window_days": 7,
+ "days_available": 7,
+ "by_crime_type": [
+  {
+   "type": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "today": 3,
+   "avg_prev_7d": 2.57,
+   "delta_pct": 16.7,
+   "surge": false
+  },
+  {
+   "type": "ยาเสพติด",
+   "today": 3,
+   "avg_prev_7d": 3.29,
+   "delta_pct": -8.7,
+   "surge": false
+  },
+  {
+   "type": "คดีทรัพย์สิน",
+   "today": 2,
+   "avg_prev_7d": 0.86,
+   "delta_pct": 133.3,
+   "surge": false
+  },
+  {
+   "type": "ค้ามนุษย์ แรงงานผิดกฎหมาย และคุ้มครองเด็ก",
+   "today": 2,
+   "avg_prev_7d": 0.71,
+   "delta_pct": 180.0,
+   "surge": false
+  },
+  {
+   "type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "today": 1,
+   "avg_prev_7d": 1.43,
+   "delta_pct": -30.0,
+   "surge": false
+  },
+  {
+   "type": "พนันและบ่อนผิดกฎหมาย",
+   "today": 1,
+   "avg_prev_7d": 0.86,
+   "delta_pct": 16.7,
+   "surge": false
+  },
+  {
+   "type": "คดีชีวิต ร่างกาย และเพศ",
+   "today": 1,
+   "avg_prev_7d": 3.57,
+   "delta_pct": -72.0,
+   "surge": false
+  },
+  {
+   "type": "ความสงบเรียบร้อยและความมั่นคงภายใน",
+   "today": 1,
+   "avg_prev_7d": 0.14,
+   "delta_pct": 600.0,
+   "surge": false
+  },
+  {
+   "type": "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "today": 1,
+   "avg_prev_7d": 0.86,
+   "delta_pct": 16.7,
+   "surge": false
+  },
+  {
+   "type": "คุ้มครองผู้บริโภคและสินค้าผิดกฎหมาย",
+   "today": 1,
+   "avg_prev_7d": 0.71,
+   "delta_pct": 40.0,
+   "surge": false
+  },
+  {
+   "type": "ความปลอดภัยทางหลวงและการสกัดจับ",
+   "today": 1,
+   "avg_prev_7d": 0.29,
+   "delta_pct": 250.0,
+   "surge": false
+  }
+ ],
+ "by_mo": [
+  {
+   "mo": "ลำเลียงยาเสพติด",
+   "today": 3
+  },
+  {
+   "mo": "นอมินีธุรกิจต่างชาติ",
+   "today": 1
+  },
+  {
+   "mo": "บัญชีม้า/ซิมม้า",
+   "today": 1
+  },
+  {
+   "mo": "บ่อน/คาสิโนผิดกฎหมาย",
+   "today": 1
+  },
+  {
+   "mo": "แรงงานต่างด้าวผิดกฎหมาย",
+   "today": 1
+  },
+  {
+   "mo": "สินค้า/ยาปลอม",
+   "today": 1
+  }
+ ],
+ "by_province": [
+  {
+   "province": "กรุงเทพมหานคร",
+   "today": 5,
+   "avg_prev_7d": 5.86
+  },
+  {
+   "province": "นนทบุรี",
+   "today": 2,
+   "avg_prev_7d": 0.86
+  },
+  {
+   "province": "ยโสธร",
+   "today": 1,
+   "avg_prev_7d": 0.14
+  },
+  {
+   "province": "พิษณุโลก",
+   "today": 1,
+   "avg_prev_7d": 0.14
+  },
+  {
+   "province": "ชลบุรี",
+   "today": 1,
+   "avg_prev_7d": 2.14
+  },
+  {
+   "province": "สงขลา",
+   "today": 1,
+   "avg_prev_7d": 0.29
+  },
+  {
+   "province": "กาฬสินธุ์",
+   "today": 1,
+   "avg_prev_7d": 0.14
+  },
+  {
+   "province": "ปัตตานี",
+   "today": 1,
+   "avg_prev_7d": 0.0
+  }
+ ]
+}
