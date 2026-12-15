@@ -1,0 +1,160 @@
+{
+ "baseline": "ok",
+ "window_days": 7,
+ "days_available": 7,
+ "by_crime_type": [
+  {
+   "type": "ยาเสพติด",
+   "today": 6,
+   "avg_prev_7d": 3.14,
+   "delta_pct": 90.9,
+   "surge": true
+  },
+  {
+   "type": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "today": 4,
+   "avg_prev_7d": 1.86,
+   "delta_pct": 115.4,
+   "surge": true
+  },
+  {
+   "type": "คดีชีวิต ร่างกาย และเพศ",
+   "today": 2,
+   "avg_prev_7d": 3.29,
+   "delta_pct": -39.1,
+   "surge": false
+  },
+  {
+   "type": "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "today": 2,
+   "avg_prev_7d": 0.57,
+   "delta_pct": 250.0,
+   "surge": false
+  },
+  {
+   "type": "ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ",
+   "today": 2,
+   "avg_prev_7d": 0.57,
+   "delta_pct": 250.0,
+   "surge": false
+  },
+  {
+   "type": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "today": 2,
+   "avg_prev_7d": 2.86,
+   "delta_pct": -30.0,
+   "surge": false
+  },
+  {
+   "type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "today": 1,
+   "avg_prev_7d": 1.14,
+   "delta_pct": -12.5,
+   "surge": false
+  },
+  {
+   "type": "อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "today": 1,
+   "avg_prev_7d": 0.86,
+   "delta_pct": 16.7,
+   "surge": false
+  },
+  {
+   "type": "ความสงบเรียบร้อยและความมั่นคงภายใน",
+   "today": 1,
+   "avg_prev_7d": 0.29,
+   "delta_pct": 250.0,
+   "surge": false
+  },
+  {
+   "type": "คดีทรัพย์สิน",
+   "today": 1,
+   "avg_prev_7d": 1.0,
+   "delta_pct": 0.0,
+   "surge": false
+  },
+  {
+   "type": "ค้ามนุษย์ แรงงานผิดกฎหมาย และคุ้มครองเด็ก",
+   "today": 1,
+   "avg_prev_7d": 1.0,
+   "delta_pct": 0.0,
+   "surge": false
+  }
+ ],
+ "by_mo": [
+  {
+   "mo": "ลำเลียงยาเสพติด",
+   "today": 6
+  },
+  {
+   "mo": "หลอกลงทุนหุ้น/ฟอเร็กซ์",
+   "today": 1
+  },
+  {
+   "mo": "บัญชีม้า/ซิมม้า",
+   "today": 1
+  },
+  {
+   "mo": "นอมินีธุรกิจต่างชาติ",
+   "today": 1
+  },
+  {
+   "mo": "แรงงานต่างด้าวผิดกฎหมาย",
+   "today": 1
+  },
+  {
+   "mo": "แชร์ลูกโซ่",
+   "today": 1
+  },
+  {
+   "mo": "หลอกหางาน",
+   "today": 1
+  },
+  {
+   "mo": "ฟอกเงิน",
+   "today": 1
+  }
+ ],
+ "by_province": [
+  {
+   "province": "กรุงเทพมหานคร",
+   "today": 4,
+   "avg_prev_7d": 6.14
+  },
+  {
+   "province": "เชียงใหม่",
+   "today": 3,
+   "avg_prev_7d": 0.29
+  },
+  {
+   "province": "แพร่",
+   "today": 1,
+   "avg_prev_7d": 0.14
+  },
+  {
+   "province": "นครพนม",
+   "today": 1,
+   "avg_prev_7d": 0.14
+  },
+  {
+   "province": "มหาสารคาม",
+   "today": 1,
+   "avg_prev_7d": 0.0
+  },
+  {
+   "province": "ยโสธร",
+   "today": 1,
+   "avg_prev_7d": 0.29
+  },
+  {
+   "province": "เชียงราย",
+   "today": 1,
+   "avg_prev_7d": 0.71
+  },
+  {
+   "province": "สระบุรี",
+   "today": 1,
+   "avg_prev_7d": 0.0
+  }
+ ]
+}
