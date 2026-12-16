@@ -1,0 +1,178 @@
+{
+ "baseline": "ok",
+ "window_days": 7,
+ "days_available": 7,
+ "by_crime_type": [
+  {
+   "type": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "today": 4,
+   "avg_prev_7d": 2.14,
+   "delta_pct": 86.7,
+   "surge": true
+  },
+  {
+   "type": "ยาเสพติด",
+   "today": 4,
+   "avg_prev_7d": 4.0,
+   "delta_pct": 0.0,
+   "surge": false
+  },
+  {
+   "type": "พนันและบ่อนผิดกฎหมาย",
+   "today": 3,
+   "avg_prev_7d": 0.86,
+   "delta_pct": 250.0,
+   "surge": true
+  },
+  {
+   "type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "today": 2,
+   "avg_prev_7d": 1.29,
+   "delta_pct": 55.6,
+   "surge": false
+  },
+  {
+   "type": "คดีชีวิต ร่างกาย และเพศ",
+   "today": 2,
+   "avg_prev_7d": 2.71,
+   "delta_pct": -26.3,
+   "surge": false
+  },
+  {
+   "type": "ค้ามนุษย์ แรงงานผิดกฎหมาย และคุ้มครองเด็ก",
+   "today": 2,
+   "avg_prev_7d": 1.0,
+   "delta_pct": 100.0,
+   "surge": false
+  },
+  {
+   "type": "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "today": 2,
+   "avg_prev_7d": 0.71,
+   "delta_pct": 180.0,
+   "surge": false
+  },
+  {
+   "type": "สิ่งแวดล้อม ทรัพยากร และสัตว์ป่า",
+   "today": 1,
+   "avg_prev_7d": 0.14,
+   "delta_pct": 600.0,
+   "surge": false
+  },
+  {
+   "type": "ความสงบเรียบร้อยและความมั่นคงภายใน",
+   "today": 1,
+   "avg_prev_7d": 0.43,
+   "delta_pct": 133.3,
+   "surge": false
+  },
+  {
+   "type": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "today": 1,
+   "avg_prev_7d": 3.0,
+   "delta_pct": -66.7,
+   "surge": false
+  },
+  {
+   "type": "ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ",
+   "today": 1,
+   "avg_prev_7d": 0.71,
+   "delta_pct": 40.0,
+   "surge": false
+  },
+  {
+   "type": "ความปลอดภัยทางหลวงและการสกัดจับ",
+   "today": 1,
+   "avg_prev_7d": 0.29,
+   "delta_pct": 250.0,
+   "surge": false
+  },
+  {
+   "type": "คดีทรัพย์สิน",
+   "today": 1,
+   "avg_prev_7d": 1.0,
+   "delta_pct": 0.0,
+   "surge": false
+  }
+ ],
+ "by_mo": [
+  {
+   "mo": "ลำเลียงยาเสพติด",
+   "today": 4
+  },
+  {
+   "mo": "ฟอกเงิน",
+   "today": 3
+  },
+  {
+   "mo": "พนันออนไลน์",
+   "today": 2
+  },
+  {
+   "mo": "บัญชีม้า/ซิมม้า",
+   "today": 1
+  },
+  {
+   "mo": "หลอกหางาน",
+   "today": 1
+  },
+  {
+   "mo": "ศูนย์/แก๊งสแกมชายแดน",
+   "today": 1
+  },
+  {
+   "mo": "ค้ามนุษย์บังคับกระทำผิด",
+   "today": 1
+  },
+  {
+   "mo": "หลอกซื้อขายออนไลน์",
+   "today": 1
+  },
+  {
+   "mo": "แอบอ้างเจ้าหน้าที่รัฐ/ตำรวจ",
+   "today": 1
+  }
+ ],
+ "by_province": [
+  {
+   "province": "กรุงเทพมหานคร",
+   "today": 8,
+   "avg_prev_7d": 6.14
+  },
+  {
+   "province": "ชลบุรี",
+   "today": 2,
+   "avg_prev_7d": 1.57
+  },
+  {
+   "province": "ระยอง",
+   "today": 1,
+   "avg_prev_7d": 0.14
+  },
+  {
+   "province": "พัทลุง",
+   "today": 1,
+   "avg_prev_7d": 0.0
+  },
+  {
+   "province": "นครปฐม",
+   "today": 1,
+   "avg_prev_7d": 0.14
+  },
+  {
+   "province": "ประจวบคีรีขันธ์",
+   "today": 1,
+   "avg_prev_7d": 0.29
+  },
+  {
+   "province": "อุบลราชธานี",
+   "today": 1,
+   "avg_prev_7d": 0.0
+  },
+  {
+   "province": "สงขลา",
+   "today": 1,
+   "avg_prev_7d": 0.43
+  }
+ ]
+}
