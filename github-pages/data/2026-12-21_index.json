@@ -1,0 +1,638 @@
+{
+ "date": "2026-12-21",
+ "status": "partial",
+ "generated_at": "2026-12-21T08:19:16+07:00",
+ "files": [
+  "2026-12-21_crime.html",
+  "2026-12-21_crime.json",
+  "2026-12-21_crime.md",
+  "2026-12-21_infographic.html",
+  "_alerts.json",
+  "_bd_leads.json",
+  "_brain_daily.md",
+  "_by_agency.json",
+  "_by_crime_type.json",
+  "_hotspots.json",
+  "_index.json",
+  "_tags.json",
+  "_trends.json",
+  "fonts"
+ ],
+ "stats": {
+  "total": 17,
+  "direct": 3,
+  "indirect": 14,
+  "priority_A": 3,
+  "priority_B": 11,
+  "priority_C": 3,
+  "alerts": 6,
+  "official_confirmed": 3,
+  "by_crime_type": {
+   "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ": 2,
+   "อาชญากรรมไซเบอร์และออนไลน์": 2,
+   "ค้ามนุษย์ แรงงานผิดกฎหมาย และคุ้มครองเด็ก": 2,
+   "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ": 2,
+   "ยาเสพติด": 2,
+   "คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ": 1,
+   "คดีเศรษฐกิจ การเงิน และฟอกเงิน": 1,
+   "ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ": 1,
+   "คดีชีวิต ร่างกาย และเพศ": 1,
+   "ความสงบเรียบร้อยและความมั่นคงภายใน": 1,
+   "ความปลอดภัยทางหลวงและการสกัดจับ": 1,
+   "อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ": 1
+  },
+  "total_loss_thb": 6000000,
+  "total_seized_value_thb": 60000000,
+  "total_arrested": 40
+ },
+ "articles_scraped_pass": 462,
+ "articles_in_window": 138,
+ "pages_opened": 663,
+ "posts_published": 17,
+ "official_pr_articles": 10,
+ "official_direct_posts": 3,
+ "chrome_unavailable": true,
+ "chrome_listing_sources": 0,
+ "chrome_article_opens": 0,
+ "chrome_note": "Claude in Chrome ไม่พร้อมใช้ในรอบนี้ (ส่วนขยายไม่เชื่อมต่อ) จึงกวาด listing ครบทุกแถว registry ด้วย Python HTTP 72 หน้า เปิดบทความ 591 ลิงก์ และ listing เสริม 9 หน้า; web_search เฉพาะโดเมน 2 ครั้งสำหรับแถว search_only และ ป.ป.ส.; API ข้อมูลกราฟ (brain_search) เรียกจาก VM ไม่ได้ จึงค้นข่าวเดิมจาก github-pages/data/*_crime.json",
+ "no_news_today": [
+  "A:royalthaipolice",
+  "A:ccid1",
+  "A:cib",
+  "A:csd",
+  "A:idmb",
+  "A:highway",
+  "A:ecd",
+  "A:cppd",
+  "A:atpd",
+  "A:pct",
+  "A:tcsd",
+  "A:immigration",
+  "A:metro",
+  "A:phak1",
+  "A:phak2",
+  "A:phak3",
+  "A:phak4",
+  "A:phak5",
+  "A:phak6",
+  "A:phak7",
+  "A:phak8",
+  "A:phak9",
+  "A:border_patrol",
+  "B:DSI",
+  "B:ONCB",
+  "B:AMLO",
+  "B:OAG",
+  "B:MDES",
+  "B:ThaiPoliceOnline",
+  "B:ThaiCERT",
+  "B:SEC",
+  "B:NACC",
+  "B:PACC",
+  "B:OCPB",
+  "C:34_nationtv",
+  "C:36_pptv",
+  "C:37_komchad",
+  "C:38_isra",
+  "C:41_bangkokbiz",
+  "D:45_nation",
+  "D:47_thairath_en",
+  "D:48_pattaya",
+  "D:49_phuketnews",
+  "D:50_thaipbsworld",
+  "D:52_interpol",
+  "D:53_unodc",
+  "D:54_occrp"
+ ],
+ "partial_reasons": [
+  "Claude in Chrome ไม่เชื่อมต่อ: แถว official ที่ต้องใช้ JS (ThaiPoliceOnline, MDES, DSI, ONCB) ตรวจวันที่ได้เฉพาะ HTTP",
+  "brain_search/brain_timeline (localhost:18080) เรียกจาก VM ไม่ได้ — เทียบข่าวเดิมจาก github-pages/data/*_crime.json แทน",
+  "แถว search_only ของ Batch A ใช้ web_search โดเมนตำรวจร่วมกัน 1 คำค้น",
+  "บางโพสต์เนื้อหาต่ำกว่า 350 คำเพราะแหล่งมีรายละเอียดจำกัด (drug-02, tourist-02, violent-01)"
+ ],
+ "source_health": {
+  "A:royalthaipolice": {
+   "status": "stale",
+   "url": "https://www.royalthaipolice.go.th/",
+   "tool": "http",
+   "result": "https://www.royalthaipolice.go.th/ → 200 · links=7 · หน้าแรก 200 รายการเก่า · saranitet /commander-mission/ และ /crime-prevention-and-suppression_news/ 200 รายการล่าสุด 15 ธ.ค. 2569 ก่อนหน้าต่าง",
+   "in_window_link_count": 0
+  },
+  "A:ccid1": {
+   "status": "stale",
+   "url": "https://ccid1.ccib.go.th/",
+   "tool": "http",
+   "result": "https://ccid1.ccib.go.th/ → 200 · links=15 · หน้าแรก 200 รายการเดิมก่อนหน้าต่าง",
+   "in_window_link_count": 0
+  },
+  "A:cib": {
+   "status": "ok_no_news",
+   "url": "https://www.cib.go.th/news?category=general",
+   "tool": "http",
+   "result": "https://www.cib.go.th/news?category=general → 200; https://www.cib.go.th/ → 200 · links=57 · listing /news?category=general และหน้าแรก 200 ไม่มีวันที่ในหน้าต่าง",
+   "in_window_link_count": 0
+  },
+  "A:csd": {
+   "status": "ok_no_news",
+   "url": "https://csd.go.th/",
+   "tool": "http",
+   "result": "https://csd.go.th/ → 200 · links=0 · หน้าแรก 200 ไม่มีรายการผลจับกุมลงวันที่ 20–21 ธ.ค.",
+   "in_window_link_count": 0
+  },
+  "A:idmb": {
+   "status": "ok_no_news",
+   "url": "web_search allowed_domains=[police.go.th, royalthaipolice.go.th, ccib.go.th, cib.go.th, immigration.go.th] \"ตำรวจ แถลง จับกุม 20 ธันวาคม 2569\"",
+   "tool": "search",
+   "result": "ผลเป็นหน้า ตม.จว.สกลนคร/หนองบัวลำภู (รายงานประจำเดือน ส.ค.–พ.ย. 2569) หน้า ภ.จว.สมุทรปราการ และ สภ.แม่สอด ไม่มีโพสต์ลงวันที่ 20–21 ธ.ค. 2569",
+   "in_window_link_count": 0
+  },
+  "A:highway": {
+   "status": "ok_no_news",
+   "url": "web_search allowed_domains=[police.go.th, royalthaipolice.go.th, ccib.go.th, cib.go.th, immigration.go.th] \"ตำรวจ แถลง จับกุม 20 ธันวาคม 2569\"",
+   "tool": "search",
+   "result": "ผลเป็นหน้า ตม.จว.สกลนคร/หนองบัวลำภู (รายงานประจำเดือน ส.ค.–พ.ย. 2569) หน้า ภ.จว.สมุทรปราการ และ สภ.แม่สอด ไม่มีโพสต์ลงวันที่ 20–21 ธ.ค. 2569",
+   "in_window_link_count": 0
+  },
+  "A:ecd": {
+   "status": "ok_no_news",
+   "url": "web_search allowed_domains=[police.go.th, royalthaipolice.go.th, ccib.go.th, cib.go.th, immigration.go.th] \"ตำรวจ แถลง จับกุม 20 ธันวาคม 2569\"",
+   "tool": "search",
+   "result": "ผลเป็นหน้า ตม.จว.สกลนคร/หนองบัวลำภู (รายงานประจำเดือน ส.ค.–พ.ย. 2569) หน้า ภ.จว.สมุทรปราการ และ สภ.แม่สอด ไม่มีโพสต์ลงวันที่ 20–21 ธ.ค. 2569",
+   "in_window_link_count": 0
+  },
+  "A:cppd": {
+   "status": "ok_no_news",
+   "url": "web_search allowed_domains=[police.go.th, royalthaipolice.go.th, ccib.go.th, cib.go.th, immigration.go.th] \"ตำรวจ แถลง จับกุม 20 ธันวาคม 2569\"",
+   "tool": "search",
+   "result": "ผลเป็นหน้า ตม.จว.สกลนคร/หนองบัวลำภู (รายงานประจำเดือน ส.ค.–พ.ย. 2569) หน้า ภ.จว.สมุทรปราการ และ สภ.แม่สอด ไม่มีโพสต์ลงวันที่ 20–21 ธ.ค. 2569",
+   "in_window_link_count": 0
+  },
+  "A:atpd": {
+   "status": "stale",
+   "url": "https://humantrafficking.police.go.th/",
+   "tool": "http",
+   "result": "https://humantrafficking.police.go.th/ → 200 · links=70 · listing 200 มี 5 permalink วันที่ปี 2564–2568",
+   "in_window_link_count": 0
+  },
+  "A:tourist_police": {
+   "status": "ok_with_news",
+   "url": "https://www.touristpolice.go.th/tpb-news",
+   "tool": "http",
+   "result": "https://www.touristpolice.go.th/tpb-news → 200; https://www.touristpolice.go.th/ → 200 · links=68 · /tpb-news 200 · 7 permalink · 1 ข่าวในหน้าต่าง (หมายแดง INTERPOL ชาวเกาหลีใต้) ใช้เป็นแหล่งหลัก",
+   "in_window_link_count": 1
+  },
+  "A:pct": {
+   "status": "ok_no_news",
+   "url": "web_search allowed_domains=[police.go.th, royalthaipolice.go.th, ccib.go.th, cib.go.th, immigration.go.th] \"ตำรวจ แถลง จับกุม 20 ธันวาคม 2569\"",
+   "tool": "search",
+   "result": "ผลเป็นหน้า ตม.จว.สกลนคร/หนองบัวลำภู (รายงานประจำเดือน ส.ค.–พ.ย. 2569) หน้า ภ.จว.สมุทรปราการ และ สภ.แม่สอด ไม่มีโพสต์ลงวันที่ 20–21 ธ.ค. 2569",
+   "in_window_link_count": 0
+  },
+  "A:tcsd": {
+   "status": "ok_no_news",
+   "url": "web_search allowed_domains=[police.go.th, royalthaipolice.go.th, ccib.go.th, cib.go.th, immigration.go.th] \"ตำรวจ แถลง จับกุม 20 ธันวาคม 2569\"",
+   "tool": "search",
+   "result": "ผลเป็นหน้า ตม.จว.สกลนคร/หนองบัวลำภู (รายงานประจำเดือน ส.ค.–พ.ย. 2569) หน้า ภ.จว.สมุทรปราการ และ สภ.แม่สอด ไม่มีโพสต์ลงวันที่ 20–21 ธ.ค. 2569",
+   "in_window_link_count": 0
+  },
+  "A:immigration": {
+   "status": "ok_no_news",
+   "url": "https://www.immigration.go.th/",
+   "tool": "http",
+   "result": "https://www.immigration.go.th/ → 200 · links=147 · หน้าแรก 200 ไม่พบรายการข่าวที่มีวันที่ในหน้าต่าง (คดี ตม.ปาดังเบซาร์และ ตม.นราธิวาสพบผ่านมติชน)",
+   "in_window_link_count": 0
+  },
+  "A:cops_magazine": {
+   "status": "ok_with_news",
+   "url": "https://www.cops-magazine.com/",
+   "tool": "http",
+   "result": "https://www.cops-magazine.com/ → 200; https://www.cops-magazine.com/home/ → 200; https://www.cops-magazine.com/category/crime-zone/ → 200; https://www.cops-magazine.com/category/crime-zone/page/2/ → 200 · links=357 · listing / /home/ และ /category/crime-zone/ 2 หน้า 200 · 45 permalink เปิดครบ · 9 บทความในหน้าต่าง ใช้เป็นแหล่งหลัก 2 เรื่อง (หลวงพี่จัสติน ดส.จับผู้ต้องหาคดีเด็ก 15 ปี) ยืนยัน 1 (ตำรวจท่องเที่ยว) · ที่เหลือเป็นกิจกรรมตำรวจ ก.ตร. และหนี้ตำรวจ",
+   "in_window_link_count": 9
+  },
+  "A:metro": {
+   "status": "ok_no_news",
+   "url": "https://www.metro.police.go.th/",
+   "tool": "http",
+   "result": "https://www.metro.police.go.th/ → 200 · links=77 · หน้าแรก บช.น. 200 ไม่มีข่าวลงวันที่ในหน้าต่าง",
+   "in_window_link_count": 0
+  },
+  "A:phak1": {
+   "status": "ok_no_news",
+   "url": "web_search allowed_domains=[police.go.th, royalthaipolice.go.th, ccib.go.th, cib.go.th, immigration.go.th] \"ตำรวจ แถลง จับกุม 20 ธันวาคม 2569\"",
+   "tool": "search",
+   "result": "ผลเป็นหน้า ตม.จว.สกลนคร/หนองบัวลำภู (รายงานประจำเดือน ส.ค.–พ.ย. 2569) หน้า ภ.จว.สมุทรปราการ และ สภ.แม่สอด ไม่มีโพสต์ลงวันที่ 20–21 ธ.ค. 2569",
+   "in_window_link_count": 0
+  },
+  "A:phak2": {
+   "status": "ok_no_news",
+   "url": "web_search allowed_domains=[police.go.th, royalthaipolice.go.th, ccib.go.th, cib.go.th, immigration.go.th] \"ตำรวจ แถลง จับกุม 20 ธันวาคม 2569\"",
+   "tool": "search",
+   "result": "ผลเป็นหน้า ตม.จว.สกลนคร/หนองบัวลำภู (รายงานประจำเดือน ส.ค.–พ.ย. 2569) หน้า ภ.จว.สมุทรปราการ และ สภ.แม่สอด ไม่มีโพสต์ลงวันที่ 20–21 ธ.ค. 2569",
+   "in_window_link_count": 0
+  },
+  "A:phak3": {
+   "status": "ok_no_news",
+   "url": "web_search allowed_domains=[police.go.th, royalthaipolice.go.th, ccib.go.th, cib.go.th, immigration.go.th] \"ตำรวจ แถลง จับกุม 20 ธันวาคม 2569\"",
+   "tool": "search",
+   "result": "ผลเป็นหน้า ตม.จว.สกลนคร/หนองบัวลำภู (รายงานประจำเดือน ส.ค.–พ.ย. 2569) หน้า ภ.จว.สมุทรปราการ และ สภ.แม่สอด ไม่มีโพสต์ลงวันที่ 20–21 ธ.ค. 2569",
+   "in_window_link_count": 0
+  },
+  "A:phak4": {
+   "status": "ok_no_news",
+   "url": "web_search allowed_domains=[police.go.th, royalthaipolice.go.th, ccib.go.th, cib.go.th, immigration.go.th] \"ตำรวจ แถลง จับกุม 20 ธันวาคม 2569\"",
+   "tool": "search",
+   "result": "ผลเป็นหน้า ตม.จว.สกลนคร/หนองบัวลำภู (รายงานประจำเดือน ส.ค.–พ.ย. 2569) หน้า ภ.จว.สมุทรปราการ และ สภ.แม่สอด ไม่มีโพสต์ลงวันที่ 20–21 ธ.ค. 2569",
+   "in_window_link_count": 0
+  },
+  "A:phak5": {
+   "status": "ok_no_news",
+   "url": "web_search allowed_domains=[police.go.th, royalthaipolice.go.th, ccib.go.th, cib.go.th, immigration.go.th] \"ตำรวจ แถลง จับกุม 20 ธันวาคม 2569\"",
+   "tool": "search",
+   "result": "ผลเป็นหน้า ตม.จว.สกลนคร/หนองบัวลำภู (รายงานประจำเดือน ส.ค.–พ.ย. 2569) หน้า ภ.จว.สมุทรปราการ และ สภ.แม่สอด ไม่มีโพสต์ลงวันที่ 20–21 ธ.ค. 2569",
+   "in_window_link_count": 0
+  },
+  "A:phak6": {
+   "status": "ok_no_news",
+   "url": "web_search allowed_domains=[police.go.th, royalthaipolice.go.th, ccib.go.th, cib.go.th, immigration.go.th] \"ตำรวจ แถลง จับกุม 20 ธันวาคม 2569\"",
+   "tool": "search",
+   "result": "ผลเป็นหน้า ตม.จว.สกลนคร/หนองบัวลำภู (รายงานประจำเดือน ส.ค.–พ.ย. 2569) หน้า ภ.จว.สมุทรปราการ และ สภ.แม่สอด ไม่มีโพสต์ลงวันที่ 20–21 ธ.ค. 2569",
+   "in_window_link_count": 0
+  },
+  "A:phak7": {
+   "status": "ok_no_news",
+   "url": "web_search allowed_domains=[police.go.th, royalthaipolice.go.th, ccib.go.th, cib.go.th, immigration.go.th] \"ตำรวจ แถลง จับกุม 20 ธันวาคม 2569\"",
+   "tool": "search",
+   "result": "ผลเป็นหน้า ตม.จว.สกลนคร/หนองบัวลำภู (รายงานประจำเดือน ส.ค.–พ.ย. 2569) หน้า ภ.จว.สมุทรปราการ และ สภ.แม่สอด ไม่มีโพสต์ลงวันที่ 20–21 ธ.ค. 2569",
+   "in_window_link_count": 0
+  },
+  "A:phak8": {
+   "status": "ok_no_news",
+   "url": "web_search allowed_domains=[police.go.th, royalthaipolice.go.th, ccib.go.th, cib.go.th, immigration.go.th] \"ตำรวจ แถลง จับกุม 20 ธันวาคม 2569\"",
+   "tool": "search",
+   "result": "ผลเป็นหน้า ตม.จว.สกลนคร/หนองบัวลำภู (รายงานประจำเดือน ส.ค.–พ.ย. 2569) หน้า ภ.จว.สมุทรปราการ และ สภ.แม่สอด ไม่มีโพสต์ลงวันที่ 20–21 ธ.ค. 2569",
+   "in_window_link_count": 0
+  },
+  "A:phak9": {
+   "status": "ok_no_news",
+   "url": "web_search allowed_domains=[police.go.th, royalthaipolice.go.th, ccib.go.th, cib.go.th, immigration.go.th] \"ตำรวจ แถลง จับกุม 20 ธันวาคม 2569\"",
+   "tool": "search",
+   "result": "ผลเป็นหน้า ตม.จว.สกลนคร/หนองบัวลำภู (รายงานประจำเดือน ส.ค.–พ.ย. 2569) หน้า ภ.จว.สมุทรปราการ และ สภ.แม่สอด ไม่มีโพสต์ลงวันที่ 20–21 ธ.ค. 2569",
+   "in_window_link_count": 0
+  },
+  "A:border_patrol": {
+   "status": "ok_no_news",
+   "url": "web_search allowed_domains=[police.go.th, royalthaipolice.go.th, ccib.go.th, cib.go.th, immigration.go.th] \"ตำรวจ แถลง จับกุม 20 ธันวาคม 2569\"",
+   "tool": "search",
+   "result": "ผลเป็นหน้า ตม.จว.สกลนคร/หนองบัวลำภู (รายงานประจำเดือน ส.ค.–พ.ย. 2569) หน้า ภ.จว.สมุทรปราการ และ สภ.แม่สอด ไม่มีโพสต์ลงวันที่ 20–21 ธ.ค. 2569",
+   "in_window_link_count": 0
+  },
+  "B:DSI": {
+   "status": "stale",
+   "url": "https://www.dsi.go.th/th/Type/Mission-News",
+   "tool": "http",
+   "result": "https://www.dsi.go.th/th/Type/Mission-News → 200 · links=115 · Mission-News 200 · 19 permalink ไม่มี meta วันที่ เนื้อหาอ้างวันที่ 9–17 ธ.ค. 2569 ก่อนหน้าต่าง · ข่าวอายัดบัญชีมูลนิธิพบผ่านสื่อ",
+   "in_window_link_count": 0
+  },
+  "B:ONCB": {
+   "status": "stale",
+   "url": "https://www.oncb.go.th/",
+   "tool": "http",
+   "result": "https://www.oncb.go.th/ → 200; https://www.oncb.go.th/information-news → 200 · links=56 · หน้าแรกและ /information-news 200 · 6 permalink เนื้อหาลงวันที่ 14–18 ธ.ค. 2569 ก่อนหน้าต่าง",
+   "in_window_link_count": 0
+  },
+  "B:AMLO": {
+   "status": "ok_no_news",
+   "url": "https://www.amlo.go.th/",
+   "tool": "http",
+   "result": "https://www.amlo.go.th/ → 200 · links=0 · หน้าแรก 200 ไม่มี permalink ข่าวที่ parser จับได้",
+   "in_window_link_count": 0
+  },
+  "B:OAG": {
+   "status": "ok_no_news",
+   "url": "https://www.ago.go.th/",
+   "tool": "http",
+   "result": "https://www.ago.go.th/ → 200 · links=117 · listing 200 · 15 permalink ล่าสุด 16–18 ธ.ค. 2569 ไม่มีรายการคดีในหน้าต่าง",
+   "in_window_link_count": 0
+  },
+  "B:Corrections": {
+   "status": "blocked",
+   "url": "https://www.correct.go.th/",
+   "tool": "http",
+   "result": "https://www.correct.go.th/ → 200 · links=150 · robots_disallowed ตาม registry — ไม่ใช้เนื้อหา",
+   "in_window_link_count": 0
+  },
+  "B:MDES": {
+   "status": "stale",
+   "url": "https://www.mdes.go.th/news",
+   "tool": "http",
+   "result": "https://www.mdes.go.th/news → 200; https://www.mdes.go.th/ → 200 · links=196 · /news 200 · 45 permalink parser ได้แต่หัวเว็บ ไม่มีวันที่ในหน้าต่าง (Chrome ไม่พร้อม ตรวจซ้ำไม่ได้)",
+   "in_window_link_count": 0
+  },
+  "B:ThaiPoliceOnline": {
+   "status": "ok_no_news",
+   "url": "https://www.thaipoliceonline.go.th/",
+   "tool": "http",
+   "result": "https://www.thaipoliceonline.go.th/ → 200 · links=0 · หน้าแรก 200 (HTTP) หน้าต้องใช้ JavaScript และ Chrome ไม่พร้อมในรอบนี้ ไม่พบรายการเตือนภัยลงวันที่ — ไม่ได้กรอกฟอร์ม",
+   "in_window_link_count": 0
+  },
+  "B:ThaiCERT": {
+   "status": "ok_no_news",
+   "url": "https://www.thaicert.or.th/",
+   "tool": "http",
+   "result": "https://www.thaicert.or.th/ → 200 · links=112 · หน้าแรก 200 · 6 ประกาศลงวันที่ 18 ธ.ค. เป็นช่องโหว่ซอฟต์แวร์ ไม่มีเหตุคดีในหน้าต่าง",
+   "in_window_link_count": 0
+  },
+  "B:SEC": {
+   "status": "ok_no_news",
+   "url": "https://www.sec.or.th/",
+   "tool": "http",
+   "result": "https://www.sec.or.th/ → 200 · links=0 · หน้าแรก 200 ไม่มีรายการประกาศเตือนลงวันที่ในหน้าต่าง",
+   "in_window_link_count": 0
+  },
+  "B:NACC": {
+   "status": "ok_no_news",
+   "url": "https://www.nacc.go.th",
+   "tool": "http",
+   "result": "https://www.nacc.go.th → 200 · links=1 · หน้าแรก 200 เป็น splash ไม่มีรายการข่าว",
+   "in_window_link_count": 0
+  },
+  "B:PACC": {
+   "status": "ok_no_news",
+   "url": "https://www.pacc.go.th/home1",
+   "tool": "http",
+   "result": "https://www.pacc.go.th/home1 → 200; https://www.pacc.go.th/ → 200 · links=102 · /home1 200 permalink 3 รายการเป็นหน้าทั่วไป ไม่มีวันที่ในหน้าต่าง",
+   "in_window_link_count": 0
+  },
+  "B:OCPB": {
+   "status": "ok_no_news",
+   "url": "https://www.ocpb.go.th/",
+   "tool": "http",
+   "result": "https://www.ocpb.go.th/ → 200 · links=0 · หน้าแรก 200 ไม่มีรายการข่าว",
+   "in_window_link_count": 0
+  },
+  "C:27_thairath": {
+   "status": "ok_with_news",
+   "url": "https://www.thairath.co.th/news/crime",
+   "tool": "http",
+   "result": "https://www.thairath.co.th/news/crime → 200; https://www.thairath.co.th/news/crime?page=2 → 200 · links=78 · listing 2 หน้า 200 · 8 รายการในหน้าต่าง ใช้เป็นแหล่งหลัก 1 เรื่อง (กระบี่) ยืนยัน 5 เรื่อง · ข่าวข่มขืนผู้สูงอายุไม่เผยแพร่ในรอบนี้",
+   "in_window_link_count": 8
+  },
+  "C:28_dailynews": {
+   "status": "ok_with_news",
+   "url": "https://www.dailynews.co.th/crime/",
+   "tool": "http",
+   "result": "https://www.dailynews.co.th/crime/ → 200; https://www.dailynews.co.th/crime/page/2/ → 200 · links=300 · listing 2 หน้า 200 · 12 รายการในหน้าต่าง ยืนยัน 5 เรื่อง ผนวกคดีเดิม 1 (Ticac) · ที่เหลือเป็นต่างประเทศ การเมือง และข่าวมรณกรรม",
+   "in_window_link_count": 12
+  },
+  "C:29_mgr": {
+   "status": "ok_with_news",
+   "url": "https://mgronline.com/crime",
+   "tool": "http",
+   "result": "https://mgronline.com/crime → 200; https://mgronline.com/crime/ → 200; https://mgronline.com/crime?page=2 → 200 · links=354 · listing 2 หน้า 200 · 12 รายการในหน้าต่าง ใช้เป็นแหล่งหลัก 1 เรื่อง (มาตรการปีใหม่) ยืนยัน 7 เรื่อง · เนื้อหาดึงด้วย selector สำรอง",
+   "in_window_link_count": 12
+  },
+  "C:30_matichon": {
+   "status": "ok_with_news",
+   "url": "https://www.matichon.co.th/local/crime",
+   "tool": "http",
+   "result": "https://www.matichon.co.th/local/crime → 200; https://www.matichon.co.th/local/crime/page/2 → 200 · links=129 · listing 2 หน้า 200 · 15 รายการในหน้าต่าง ใช้เป็นแหล่งหลัก 5 เรื่อง (DSI สน.ทุ่งสองห้อง ดส. ปาดังเบซาร์ นราธิวาส) ยืนยันหลายเรื่อง",
+   "in_window_link_count": 15
+  },
+  "C:31_khaosod": {
+   "status": "ok_with_news",
+   "url": "https://www.khaosod.co.th/crime",
+   "tool": "http",
+   "result": "https://www.khaosod.co.th/crime → 200; https://www.khaosod.co.th/ → 200; https://www.khaosod.co.th/crime/page/2 → 200 · links=264 · listing 2 หน้า 200 · 6 รายการในหน้าต่าง ยืนยัน 2 เรื่อง · ข่าวนักเรียน ม.3 เสียชีวิตเกี่ยวกับเยาวชน ไม่เผยแพร่",
+   "in_window_link_count": 6
+  },
+  "C:32_thaipbs": {
+   "status": "ok_with_news",
+   "url": "https://www.thaipbs.or.th/news/categories/crime",
+   "tool": "http",
+   "result": "https://www.thaipbs.or.th/news/categories/crime → 200; https://www.thaipbs.or.th/news/categories/crime?page=2 → 200 · links=148 · listing 2 หน้า 200 · 4 รายการในหน้าต่าง ใช้เป็นแหล่งหลัก 1 เรื่อง (สี่แยกบ้านโพธิ์) ยืนยัน 3",
+   "in_window_link_count": 4
+  },
+  "C:33_amarintv": {
+   "status": "ok_with_news",
+   "url": "https://www.amarintv.com/news/crime",
+   "tool": "http",
+   "result": "https://www.amarintv.com/news/crime → 200; https://www.amarintv.com/news/crime?page=2 → 200 · links=300 · listing 2 หน้า 200 · 6 รายการในหน้าต่าง ใช้เป็นแหล่งหลัก 1 เรื่อง (บานา) ยืนยัน 3 ผนวกคดีเดิม 1",
+   "in_window_link_count": 6
+  },
+  "C:34_nationtv": {
+   "status": "ok_no_news",
+   "url": "https://www.nationtv.tv/crime",
+   "tool": "http",
+   "result": "https://www.nationtv.tv/crime → 200 · links=24 · listing 200 ไม่มี permalink หมวดอาชญากรรมตรงรูปแบบ",
+   "in_window_link_count": 0
+  },
+  "C:35_ch7": {
+   "status": "blocked",
+   "url": "https://news.ch7.com/crime",
+   "tool": "http",
+   "result": "https://news.ch7.com/crime → 200 · links=0 · robots_disallowed ตาม registry — ไม่ใช้เนื้อหา",
+   "in_window_link_count": 0
+  },
+  "C:36_pptv": {
+   "status": "ok_no_news",
+   "url": "https://www.pptvhd36.com/news/อาชญากรรม",
+   "tool": "http",
+   "result": "https://www.pptvhd36.com/news/อาชญากรรม → 200 · links=93 · listing 200 ไม่มี permalink ใหม่ในหน้าต่าง",
+   "in_window_link_count": 0
+  },
+  "C:37_komchad": {
+   "status": "ok_no_news",
+   "url": "https://www.komchadluek.net/crime",
+   "tool": "http",
+   "result": "https://www.komchadluek.net/crime → 200 · links=0 · listing 200 ไม่มี permalink ตรงรูปแบบในหน้าต่าง",
+   "in_window_link_count": 0
+  },
+  "C:38_isra": {
+   "status": "ok_no_news",
+   "url": "https://www.isranews.org/",
+   "tool": "http",
+   "result": "https://www.isranews.org/ → 200 · links=0 · หน้าแรก 200 ไม่มี permalink ข่าวตำรวจในหน้าต่าง",
+   "in_window_link_count": 0
+  },
+  "C:39_naewna": {
+   "status": "ok_with_news",
+   "url": "https://www.naewna.com/",
+   "tool": "http",
+   "result": "https://www.naewna.com/ → 200 · links=146 · 2 รายการในหน้าต่าง ใช้ยืนยัน 2 เรื่อง (กระบี่ FLY CLUB)",
+   "in_window_link_count": 2
+  },
+  "C:40_thaipost": {
+   "status": "ok_with_news",
+   "url": "https://www.thaipost.net/",
+   "tool": "http",
+   "result": "https://www.thaipost.net/ → 200; https://www.thaipost.net/criminality-news/ → 200 · links=198 · listing 2 หน้า 200 · 10 รายการในหน้าต่าง ใช้เป็นแหล่งหลัก 2 เรื่อง (FLY CLUB ยุทธวิธีจุดตรวจ) ยืนยัน 3 · ที่เหลือเป็นอากาศ",
+   "in_window_link_count": 10
+  },
+  "C:41_bangkokbiz": {
+   "status": "ok_no_news",
+   "url": "https://www.bangkokbiznews.com/",
+   "tool": "http",
+   "result": "https://www.bangkokbiznews.com/ → 200 · links=9 · 2 รายการในหน้าต่าง เป็นราคาทองและอากาศ",
+   "in_window_link_count": 2
+  },
+  "C:42_thaiger_th": {
+   "status": "ok_with_news",
+   "url": "https://thethaiger.com/th/news",
+   "tool": "http",
+   "result": "https://thethaiger.com/th/news → 200; https://thethaiger.com/th/news/page/2 → 200 · links=190 · listing 2 หน้า 200 · 11 รายการในหน้าต่าง ยืนยัน 1 เรื่อง (บ้านโพธิ์) ที่เหลือเป็นบันเทิง ดูดวง กีฬา",
+   "in_window_link_count": 11
+  },
+  "D:43_bkkpost": {
+   "status": "ok_with_news",
+   "url": "https://www.bangkokpost.com/thailand/general/",
+   "tool": "http",
+   "result": "https://www.bangkokpost.com/thailand/general/ → 200 · links=50 · 9 รายการในหน้าต่าง ใช้เป็นแหล่งหลัก 3 เรื่อง (คนไทย 18 คนในเมียนมา ไอซ์พิษณุโลก ไอซ์นราธิวาส) ยืนยัน 1 · เนื้อหาบางส่วนถูกกลับลำดับตัวอักษร อ่านได้หลังกลับข้อความ",
+   "in_window_link_count": 9
+  },
+  "D:44_thaiger": {
+   "status": "ok_with_news",
+   "url": "https://thethaiger.com/hot-news/crime",
+   "tool": "http",
+   "result": "https://thethaiger.com/hot-news/crime → 200; https://thethaiger.com/news → 200 · links=300 · listing /hot-news/crime และ /news 200 · 11 รายการในหน้าต่าง ยืนยัน 1 เรื่อง (FLY CLUB) ผนวกคดีเดิม 1 (ลักเงินนักท่องเที่ยวฝรั่งเศส)",
+   "in_window_link_count": 11
+  },
+  "D:45_nation": {
+   "status": "ok_no_news",
+   "url": "https://www.nationthailand.com/",
+   "tool": "http",
+   "result": "https://www.nationthailand.com/ → 200 · links=18 · 3 รายการในหน้าต่าง เป็นมรณกรรมอดีตนายกฯ อากาศ และต่างประเทศ",
+   "in_window_link_count": 3
+  },
+  "D:46_khaosodeng": {
+   "status": "ok_with_news",
+   "url": "https://www.khaosodenglish.com/",
+   "tool": "http",
+   "result": "https://www.khaosodenglish.com/ → 200 · links=150 · 2 รายการในหน้าต่าง ใช้ยืนยัน 2 เรื่อง (สน.ทุ่งสองห้อง FLY CLUB)",
+   "in_window_link_count": 2
+  },
+  "D:47_thairath_en": {
+   "status": "stale",
+   "url": "https://en.thairath.co.th/news/crime",
+   "tool": "http",
+   "result": "https://en.thairath.co.th/news/crime → 200 · links=24 · listing 200 มี 5 permalink ไม่มีวันที่ในหน้าต่าง",
+   "in_window_link_count": 0
+  },
+  "D:48_pattaya": {
+   "status": "ok_no_news",
+   "url": "https://www.pattayamail.com/",
+   "tool": "http",
+   "result": "https://www.pattayamail.com/ → 200 · links=150 · 11 รายการในหน้าต่าง เป็นการท่องเที่ยว สุขภาพ จราจร · คดีลักทรัพย์นักท่องเที่ยวรัสเซียและ overstay ชาวอินเดียเป็นข่าวเล็ก ไม่เผยแพร่",
+   "in_window_link_count": 11
+  },
+  "D:49_phuketnews": {
+   "status": "ok_no_news",
+   "url": "https://www.thephuketnews.com/",
+   "tool": "http",
+   "result": "https://www.thephuketnews.com/ → 200 · links=99 · 1 รายการในหน้าต่าง เป็นอุบัติเหตุถนน",
+   "in_window_link_count": 1
+  },
+  "D:50_thaipbsworld": {
+   "status": "ok_no_news",
+   "url": "https://www.thaipbsworld.com/",
+   "tool": "http",
+   "result": "https://www.thaipbsworld.com/ → 200 · links=64 · 3 รายการในหน้าต่าง เป็นการเมืองและไฟป่า",
+   "in_window_link_count": 3
+  },
+  "D:51_aseannow": {
+   "status": "parser_failed",
+   "url": "https://aseannow.com/forum/163-thailand-crime-news/",
+   "tool": "http",
+   "result": "https://aseannow.com/forum/163-thailand-crime-news/ → 404 · links=47 · HTTP 404 ที่ URL ฟอรัม",
+   "in_window_link_count": 0
+  },
+  "D:52_interpol": {
+   "status": "ok_no_news",
+   "url": "https://www.interpol.int/en/News-and-Events/News",
+   "tool": "http",
+   "result": "https://www.interpol.int/en/News-and-Events/News → 200 · links=12 · listing 200 ไม่มีข่าวเกี่ยวกับไทย/ภูมิภาคในหน้าต่าง",
+   "in_window_link_count": 0
+  },
+  "D:53_unodc": {
+   "status": "ok_no_news",
+   "url": "https://www.unodc.org/southeastasiaandpacific/",
+   "tool": "http",
+   "result": "https://www.unodc.org/southeastasiaandpacific/ → 200 · links=40 · listing 200 ไม่มีข่าวใหม่เกี่ยวกับภูมิภาคในหน้าต่าง",
+   "in_window_link_count": 0
+  },
+  "D:54_occrp": {
+   "status": "ok_no_news",
+   "url": "https://www.occrp.org/",
+   "tool": "http",
+   "result": "https://www.occrp.org/ → 200 · links=150 · listing 200 (40 ลิงก์) ไม่มีวันที่ในหน้าต่าง และไม่มีเรื่องเกี่ยวกับไทยในหัวข่าว",
+   "in_window_link_count": 0
+  },
+  "D:55_reuters": {
+   "status": "blocked",
+   "url": "https://www.reuters.com/legal/",
+   "tool": "http",
+   "result": "https://www.reuters.com/legal/ → 401 · links=0 · HTTP 401 (paywall) — ไม่หลบ",
+   "in_window_link_count": 0
+  }
+ },
+ "registry_issues": [
+  {
+   "key": "D:51_aseannow",
+   "url": "https://aseannow.com/forum/163-thailand-crime-news/",
+   "problem": "HTTP 404",
+   "suggested_action": "ตรวจ path ฟอรัมใหม่ก่อนแก้ registry"
+  },
+  {
+   "key": "B:ThaiPoliceOnline",
+   "url": "https://www.thaipoliceonline.go.th/",
+   "problem": "หน้าต้องใช้ JavaScript และ Claude in Chrome ไม่เชื่อมต่อในรอบนี้",
+   "suggested_action": "เปิด Chrome พร้อมส่วนขยาย Claude ก่อนเวลา 08:01 ในรอบถัดไป"
+  },
+  {
+   "key": "B:MDES / B:DSI / B:ONCB",
+   "url": "https://www.mdes.go.th/news",
+   "problem": "permalink ไม่มี meta วันที่ทาง HTTP ต้องอาศัย Chrome อ่านวันที่จาก listing",
+   "suggested_action": "เพิ่ม parser อ่านวันที่จากข้อความในบทความ (พ.ศ.)"
+  },
+  {
+   "key": "D:43_bkkpost",
+   "url": "https://www.bangkokpost.com/thailand/general/",
+   "problem": "เนื้อหาบทความบางย่อหน้าถูกกลับลำดับตัวอักษรเมื่อดึงด้วย HTTP",
+   "suggested_action": "เพิ่มขั้นกลับข้อความในสคริปต์ดึงบทความ"
+  },
+  {
+   "key": "C:34_nationtv / C:37_komchad",
+   "url": "https://www.nationtv.tv/crime",
+   "problem": "path /crime ไม่ให้ permalink ตรงรูปแบบ",
+   "suggested_action": "หา path หมวดอาชญากรรมใหม่"
+  }
+ ],
+ "discovered_paths": [
+  {
+   "url": "https://www.touristpolice.go.th/post/commandernews2026122001",
+   "note": "รูปแบบ permalink ใหม่ /post/commandernews{YYYYMMDD}{NN} ของตำรวจท่องเที่ยว"
+  }
+ ],
+ "appended_sources_to_existing_cases": {
+  "20261220-human-04": [
+   "https://www.dailynews.co.th/news/6450970/",
+   "https://www.amarintv.com/news/crime/565686",
+   "https://www.matichon.co.th/local/crime/news_6020189",
+   "https://www.cops-magazine.com/topic/161776/"
+  ],
+  "20261220-tourist-01": [
+   "https://thethaiger.com/news/pattaya/pattaya-theft-french-tourists-foreign-youth-arrested"
+  ]
+ },
+ "skipped_out_of_scope": [
+  "เดลินิวส์ ยูเครนโจมตีสะพานไครเมีย",
+  "The Thaiger (ไทย) บันเทิง กีฬา ดูดวง",
+  "Bangkok Post การเมืองและสาธารณสุข"
+ ],
+ "not_published_in_window": [
+  "ข่าวข่มขืนผู้สูงอายุ (ไทยรัฐ) — แหล่งเดียว รอรายละเอียดคดี",
+  "นักเรียน ม.3 เสียชีวิตหลังถูกทำร้าย (ข่าวสด) — เกี่ยวกับเยาวชน แหล่งเดียว",
+  "ผู้ขับเมาพกปืนที่แจ้งวัฒนะ (รวมไว้ในโพสต์ยุทธวิธีจุดตรวจ)",
+  "นักท่องเที่ยวรัสเซียพลัดตกคอนโดพัทยา — ยังไม่มีคดี",
+  "ฟ้องนายกฯ ปมโฆษณาพนัน MotoGP — ข่าวการเมือง"
+ ]
+}
