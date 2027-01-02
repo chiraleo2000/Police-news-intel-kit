@@ -1,0 +1,58 @@
+{
+ "case_id": "20270102-property-01",
+ "title": "ตร.ทางหลวงสุราษฎร์ธานี สกัดจับหนุ่มวัย 27 ปี ลักรถยนต์ HR-V จากคอนโดฯ ภูเก็ตบนถนนสายเอเชีย",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ทล.",
+   "target_title": "บก.ทล.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.ฉลอง",
+   "target_title": "สภ.ฉลอง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สุราษฎร์ธานี",
+   "target_title": "สุราษฎร์ธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ภูเก็ต",
+   "target_title": "ภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/People/พล.ต.ต.บุญลือ ผดุงถิ่น",
+   "target_title": "พล.ต.ต.บุญลือ ผดุงถิ่น",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/นายอัษฎา",
+   "target_title": "นายอัษฎา",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/บุญลือ ผดุงถิ่น",
+   "target_title": "บุญลือ ผดุงถิ่น",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
+   "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20270102-property-01.svg"
+}

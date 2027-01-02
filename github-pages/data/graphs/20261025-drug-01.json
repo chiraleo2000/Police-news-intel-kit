@@ -1,9 +1,9 @@
 {
  "case_id": "20261025-drug-01",
  "title": "บช.น.-สตม. จับชายต่างชาติวัย 54 ปี ในคอนโดห้วยขวาง ตรวจยึดไอซ์ 15 กรัม ตามข้อกล่าวหามอมยาแอบถ่ายคลิป พำนักเกินกำหนด 2,095 วัน",
- "generated_at": "2026-11-09T04:33:32.545Z",
- "node_count": 12,
- "edge_count": 11,
+ "generated_at": "2027-01-02T08:47:47.712Z",
+ "node_count": 13,
+ "edge_count": 12,
  "relations": [
   {
    "label": "จับโดย",
@@ -69,6 +69,12 @@
    "label": "ประเภท",
    "target_id": "40_CrimeTypes/ยาเสพติด",
    "target_title": "ยาเสพติด",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ห้วยขวาง",
+   "target_title": "ห้วยขวาง",
    "direction": "out"
   }
  ],

@@ -1,14 +1,20 @@
 {
  "case_id": "20261216-cyber-03",
  "title": "ESET พบเวิร์ม NemesIIS Autohunt สแกนและเจาะเซิร์ฟเวอร์ IIS ที่ยังไม่แพตช์ช่องโหว่ CVE-2026-142748 อัตโนมัติ ครอบคลุมเป้าหมาย 74 ประเทศรวมไทย",
- "generated_at": "2026-12-16T06:09:10.199Z",
- "node_count": 4,
- "edge_count": 3,
+ "generated_at": "2027-01-02T08:47:47.712Z",
+ "node_count": 5,
+ "edge_count": 4,
  "relations": [
   {
    "label": "แจ้งโดย",
    "target_id": "30_Entities/Units/ESET",
    "target_title": "ESET",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
    "direction": "out"
   },
   {
@@ -18,10 +24,10 @@
    "direction": "out"
   },
   {
-   "label": "ประเภท",
-   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
-   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
-   "direction": "out"
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261217-cyber-08",
+   "target_title": "กระทรวงยุติธรรมสหรัฐฯ ยืนยันถูกโจมตีไซเบอร์ผ่านช่องโหว่ NemesIIS ระบบแจ้งเหตุฉุกเฉินเก่าถูกถอดออก คลื่นโจมตีที่ใช้ AI พุ่งเป้าหน่วยงานรัฐสหรัฐฯ",
+   "direction": "in"
   }
  ],
  "svg": "graphs/20261216-cyber-03.svg"

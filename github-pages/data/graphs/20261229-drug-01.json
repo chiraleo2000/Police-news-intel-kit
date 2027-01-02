@@ -1,0 +1,46 @@
+{
+ "case_id": "20261229-drug-01",
+ "title": "ตม.สมุทรสาคร รวบหนุ่มเมียนมาวัย 42 ปี ลักลอบค้ายาบ้าให้กลุ่มแรงงาน ยึดของกลาง 191 เม็ด",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.",
+   "target_title": "ตม.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สมุทรสาคร",
+   "target_title": "สมุทรสาคร",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/People/พล.ต.ต.ทรงโปรด สิริสุขะ",
+   "target_title": "พล.ต.ต.ทรงโปรด สิริสุขะ",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/ทรงโปรด สิริสุขะ",
+   "target_title": "ทรงโปรด สิริสุขะ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/สุเมธ เจนวงศ์พิทักษ์",
+   "target_title": "สุเมธ เจนวงศ์พิทักษ์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261229-drug-01.svg"
+}

@@ -1,0 +1,40 @@
+{
+ "case_id": "20270101-econ-01",
+ "title": "สน.ท่าข้าม รวบชายจีนวัย 38 ปี ใช้บัตรเครดิตผู้อื่นรูดซื้อ iPhone 18 Pro Max 2 เครื่อง มูลค่า 105,800 บาท",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สน.ท่าข้าม",
+   "target_title": "สน.ท่าข้าม",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.น.",
+   "target_title": "บช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/กรุงเทพมหานคร",
+   "target_title": "กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/วิชยานนท์ เอกตาแสง",
+   "target_title": "วิชยานนท์ เอกตาแสง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "target_title": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20270101-econ-01.svg"
+}

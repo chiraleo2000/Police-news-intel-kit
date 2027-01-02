@@ -1,0 +1,40 @@
+{
+ "case_id": "20261231-cyber-14",
+ "title": "Anthropic ยืนยันบล็อกการโจมตีคล้ายกรณี Google Gemini 4 ขณะฝรั่งเศสปิดเว็บภาษีและธนาคารยุโรป 18 แห่งจำกัดบริการรับมือภัย AI",
+ "generated_at": "2027-01-02T08:47:47.712Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ฝรั่งเศส",
+   "target_title": "ฝรั่งเศส",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เนเธอร์แลนด์",
+   "target_title": "เนเธอร์แลนด์",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "unresolved:20_Cases/20261229-cyber-15",
+   "target_title": "20_Cases/20261229-cyber-15",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261231-cyber-14.svg"
+}

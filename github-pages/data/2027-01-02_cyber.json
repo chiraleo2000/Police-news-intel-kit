@@ -1,0 +1,213 @@
+{
+ "date": "2027-01-02",
+ "date_th": "2 มกราคม พ.ศ. 2570",
+ "span_th": "28 ธ.ค. พ.ศ. 2569 - 2 ม.ค. พ.ศ. 2570",
+ "generated_at": "2027-01-02T12:10:39+07:00",
+ "format_version": 2,
+ "pipeline": "task-4-cybercrime-news-pipeline-1.0",
+ "stats": {
+  "total": 2,
+  "direct": 0,
+  "indirect": 2,
+  "priority_A": 0,
+  "priority_B": 0,
+  "priority_C": 2,
+  "alerts": 2,
+  "official_confirmed": 0,
+  "by_crime_type": {
+   "อาชญากรรมไซเบอร์และออนไลน์": 2
+  },
+  "total_loss_thb": 0,
+  "total_seized_value_thb": 0,
+  "total_arrested": 0
+ },
+ "posts": [
+  {
+   "id": "20270102-cyber-11",
+   "slug": "20270102-cyber-11",
+   "title": "เตือนภัยชุดโจมตี “d0wnp0ur” เจาะ iPhone iOS 27 ผ่านเว็บไซต์ที่ถูกแฮกแบบไม่ต้องโต้ตอบ แนะรีบอัปเดต iOS 27.3.1",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์สากล > The Hacker News",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "high",
+   "verification": "media_only",
+   "case_stage": "แถลงข่าว",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ทั่วประเทศ",
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "en",
+   "content": "เมื่อวันที่ 2 มกราคม พ.ศ. 2570 The Hacker News และ The Thaiger ฉบับไทยรายงานการค้นพบชุดโจมตีแรกที่มุ่งเป้า iOS 27 ชื่อว่า d0wnp0ur ซึ่งพัฒนาต่อยอดจากชุด sl0pra1n โดยใช้ช่องโหว่ out-of-bounds write ใน WebKit หมายเลข CVE-2026-132519\n\niVerify และ Report URI ระบุว่าหลังมีผู้เผยแพร่โค้ดช่องโหว่สาธารณะเมื่อวันที่ 27 ธันวาคม พ.ศ. 2569 เพียง 14 ชั่วโมง ผู้ไม่หวังดีก็นำไปใช้งานจริงและปรับปรุงโค้ดอีกอย่างน้อย 449 ครั้งในสองวันถัดมา โดยมุ่งขโมยคุกกี้ Safari เพื่อสวมรอยเข้าบัญชี รวมถึงประวัติการท่องเว็บ คลิปบอร์ด และภาพหน้าจอ\n\nแม้ชุดโจมตีในปัจจุบันยังไม่เสถียรเต็มที่ แต่ Apple ได้ปล่อยแพตช์แก้ไขแล้วใน iOS 27.3 และ iPadOS 27.3 จึงขอให้ผู้ใช้ในไทยและทั่วโลกรีบอัปเดตเป็น iOS 27.3.1 โดยด่วน\n\nสรุปสถานะล่าสุด ณ วันที่ 2 มกราคม พ.ศ. 2570 พื้นที่ ทั่วโลก (รวมผู้ใช้ iPhone ในไทย) หน่วยงานหลักคือ iVerify / Report URI โดยมีสถานะตามที่แหล่งข่าวระบุว่า Apple ปล่อยแพตช์แก้ไขแล้วใน iOS 27.3 / 27.3.1 (แหล่งข้อมูลที่นำมาตรวจทานรวม 2 แหล่ง ได้แก่ The Hacker News, The Thaiger (ฉบับไทย))\n\nข้อควรระวังและแนวทางปฏิบัติสำหรับประชาชน: ผู้ใช้ iPhone และ iPad ที่ยังใช้ iOS 27.0–27.2.1 รีบอัปเดตเป็น iOS 27.3.1 ทันที และหลีกเลี่ยงการเปิดเว็บไซต์ที่ไม่น่าเชื่อถือผ่านลิงก์แชตหรืออีเมลแปลกหน้า แนวทางสำหรับหน่วยงานและผู้ประกอบการ: ฝ่ายไอทีองค์กรควรเร่งบังคับนโยบายอัปเดต iOS/iPadOS เวอร์ชันล่าสุดบนอุปกรณ์ทำงานของพนักงาน\n\nทั้งนี้ข้อเท็จจริงทั้งหมดอ้างอิงเฉพาะข้อมูลที่ปรากฏในแหล่งข่าวสาธารณะข้างต้น ผู้ต้องหาหรือผู้ถูกกล่าวหายังถือเป็นผู้บริสุทธิ์จนกว่าศาลจะมีคำพิพากษาถึงที่สุด",
+   "source_url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "corroborating_sources": [
+    {
+     "name": "The Thaiger (ฉบับไทย)",
+     "url": "https://thethaiger.com/th/news/1651910/"
+    }
+   ],
+   "actions_public": [
+    "ผู้ใช้ iPhone และ iPad ที่ยังใช้ iOS 27.0–27.2.1 รีบอัปเดตเป็น iOS 27.3.1 ทันที",
+    "หลีกเลี่ยงการเปิดเว็บไซต์ที่ไม่น่าเชื่อถือผ่านลิงก์แชตหรืออีเมลแปลกหน้า"
+   ],
+   "actions_org": [
+    "ฝ่ายไอทีองค์กรควรเร่งบังคับนโยบายอัปเดต iOS/iPadOS เวอร์ชันล่าสุดบนอุปกรณ์ทำงานของพนักงาน"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [],
+    "outcome": "เตือนภัย",
+    "note": "iVerify, Report URI และสื่อไทยเตือนผู้ใช้ iPhone เร่งอัปเดตป้องกันชุดเจาะระบบ d0wnp0ur"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "ชุดโจมตี iOS 27 d0wnp0ur"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2027-01-02T10:00:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "เมื่อวันที่ 2 ม.ค. พ.ศ. 2570 The Hacker News และ The Thaiger ฉบับไทยเตือนภัยชุดโจมตีชื่อ “d0wnp0ur” ที่ใช้ช่องโหว่ WebKit (CVE-2026-132519) โจมตีผู้ใช้ iPhone ที่ใช้ iOS 27.0–27.2.1 เพียงเปิดเว็บไซต์ที่ฝังโค้ดไว้โดยไม่ต้องคลิกดาวน์โหลด เพื่อขโมยคุกกี้ Safari และข้อมูลส่วนตัว แนะนำให้รีบอัปเดตเป็น iOS 27.3.1 ทันที",
+   "analysis_notes": "เหตุการณ์: พบชุดโจมตี d0wnp0ur ใช้ CVE-2026-132519 เจาะ iPhone iOS 27.0–27.2.1 ผ่านเว็บอันตราย เตือนอัปเดต iOS 27.3.1\nหน่วยและสถานะ: iVerify / Report URI / Apple (มีแพตช์แล้ว) · เตือนภัยประชาชน\nตัวเลขในข่าว: CVE-2026-132519 · นำไปโจมตีจริงภายใน 14 ชม. · ปรับโค้ดอย่างน้อย 449 ครั้ง\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา · สรุประดับป้องกันภัยประชาชน ไม่เผยแพร่โค้ดหรือขั้นตอนโจมตี",
+   "primary_bureau": "iVerify / Report URI",
+   "area": "ทั่วโลก (รวมผู้ใช้ iPhone ในไทย)",
+   "status_th": "Apple ปล่อยแพตช์แก้ไขแล้วใน iOS 27.3 / 27.3.1",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+    },
+    {
+     "name": "The Thaiger (ฉบับไทย)",
+     "url": "https://thethaiger.com/th/news/1651910/"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [],
+    "case_stage": "แถลงข่าว",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "มัลแวร์/แอปดูดเงิน"
+    ],
+    "province": [],
+    "region": [
+     "ทั่วประเทศ",
+     "ต่างประเทศ"
+    ],
+    "units": [],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   }
+  },
+  {
+   "id": "20270102-cyber-12",
+   "slug": "20270102-cyber-12",
+   "title": "สรุปภัยไซเบอร์ต้นปี พ.ศ. 2570: เครือข่าย AI Bittensor ถูกแฮกสูญ 36 ล้านดอลลาร์ พร้อมอัปเดต OpenSSH และแรนซัมแวร์ขับเคลื่อนด้วย AI",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [
+    "คดีเศรษฐกิจ การเงิน และฟอกเงิน"
+   ],
+   "agency": "สื่อไซเบอร์สากล > The Hacker News",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "แถลงข่าว",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "en",
+   "content": "รายงานสรุปรายสัปดาห์ ThreatsDay จาก The Hacker News ต้นปี พ.ศ. 2570 ชี้ให้เห็นแนวโน้มสำคัญของภัยคุกคามไซเบอร์ รวมถึงเหตุการณ์มูลนิธิ Opentensor เปิดเผยว่าเครือข่าย AI แบบกระจายศูนย์ Bittensor ถูกแฮกสูญหายราว 230,000 TAO คิดเป็นมูลค่าประมาณ 36 ล้านดอลลาร์สหรัฐ\n\nนอกจากนี้ยังเน้นย้ำการออกแพตช์แก้ไขครั้งใหญ่ของ OpenSSH และแนวโน้มที่อาชญากรไซเบอร์หันมาใช้เครื่องมือ AI อัตโนมัติในการโจมตีและแรนซัมแวร์ ขณะที่ฝ่ายป้องกันเริ่มปรับแนวทางการทดสอบเจาะระบบสู่ระบบอัตโนมัติที่เน้นพิสูจน์ผลกระทบจริงมากกว่านับจำนวนช่องโหว่\n\nสรุปสถานะล่าสุด ณ วันที่ 2 มกราคม พ.ศ. 2570 พื้นที่ ทั่วโลก หน่วยงานหลักคือ The Hacker News (ThreatsDay) โดยมีสถานะตามที่แหล่งข่าวระบุว่า สรุปเตือนภัยประจำสัปดาห์ต้นปี พ.ศ. 2570 (แหล่งข้อมูลที่นำมาตรวจทานรวม 2 แหล่ง ได้แก่ The Hacker News)\n\nข้อควรระวังและแนวทางปฏิบัติสำหรับประชาชน: ผู้ใช้กระเป๋าคริปโทและบริการ AI กระจายศูนย์ควรตรวจสอบข่าวสารการอัปเดตความปลอดภัยอย่างใกล้ชิด แนวทางสำหรับหน่วยงานและผู้ประกอบการ: อัปเดต OpenSSH เป็นเวอร์ชันล่าสุดและตรวจสอบช่องโหว่ด้วยหลักฐานพิสูจน์การใช้งานจริง (Proof of Exploit)\n\nทั้งนี้ข้อเท็จจริงทั้งหมดอ้างอิงเฉพาะข้อมูลที่ปรากฏในแหล่งข่าวสาธารณะข้างต้น ผู้ต้องหาหรือผู้ถูกกล่าวหายังถือเป็นผู้บริสุทธิ์จนกว่าศาลจะมีคำพิพากษาถึงที่สุด",
+   "source_url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "corroborating_sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+    }
+   ],
+   "actions_public": [
+    "ผู้ใช้กระเป๋าคริปโทและบริการ AI กระจายศูนย์ควรตรวจสอบข่าวสารการอัปเดตความปลอดภัยอย่างใกล้ชิด"
+   ],
+   "actions_org": [
+    "อัปเดต OpenSSH เป็นเวอร์ชันล่าสุดและตรวจสอบช่องโหว่ด้วยหลักฐานพิสูจน์การใช้งานจริง (Proof of Exploit)"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [],
+    "outcome": "เตือนภัย",
+    "note": "รวบรวมความเสี่ยงไซเบอร์เปิดศักราชปี พ.ศ. 2570 เพื่อการเฝ้าระวังเชิงรุก"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "แฮก Bittensor 36 ล้านดอลลาร์"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2027-01-02T10:00:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "รายงาน ThreatsDay ของ The Hacker News เปิดเผยภาพรวมภัยไซเบอร์ต้นปี พ.ศ. 2570 อาทิ เหตุแฮกเครือข่าย AI กระจายศูนย์ Bittensor สูญโทเคนราว 230,000 TAO มูลค่า 36 ล้านดอลลาร์ การอัปเดตแก้ไข OpenSSH ครั้งใหญ่ แนวโน้มแรนซัมแวร์ขับเคลื่อนด้วย AI และการใช้ระบบทดสอบเจาะระบบอัตโนมัติ",
+   "analysis_notes": "เหตุการณ์: สรุป ThreatsDay ต้นปี พ.ศ. 2570: Bittensor ถูกแฮกสูญ 36 ล้านดอลลาร์ อัปเดต OpenSSH และแรนซัมแวร์ยุค AI\nหน่วยและสถานะ: สื่อไซเบอร์สากล · สรุปเตือนภัยประจำสัปดาห์\nตัวเลขในข่าว: Bittensor สูญราว 230,000 TAO (~36 ล้านดอลลาร์สหรัฐ)\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "The Hacker News (ThreatsDay)",
+   "area": "ทั่วโลก",
+   "status_th": "สรุปเตือนภัยประจำสัปดาห์ต้นปี พ.ศ. 2570",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [
+     "ECON"
+    ],
+    "case_stage": "แถลงข่าว",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "หลอกลงทุนคริปโต/สินทรัพย์ดิจิทัล"
+    ],
+    "province": [],
+    "region": [
+     "ต่างประเทศ"
+    ],
+    "units": [],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   }
+  }
+ ]
+}

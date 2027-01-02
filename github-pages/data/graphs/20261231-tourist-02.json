@@ -1,0 +1,64 @@
+{
+ "case_id": "20261231-tourist-02",
+ "title": "ตม.สงขลา บูรณาการจับ 11 ชาวติมอร์-เลสเต โอเวอร์สเตย์ พบพิรุธเตรียมผ่านมาเลเซียบินต่อไปโปรตุเกส",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.",
+   "target_title": "ตม.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บช.ทท.",
+   "target_title": "บช.ทท.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตชด.",
+   "target_title": "ตชด.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.หาดใหญ่",
+   "target_title": "สภ.หาดใหญ่",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สงขลา",
+   "target_title": "สงขลา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/หาดใหญ่",
+   "target_title": "หาดใหญ่",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พ.ต.อ.เฉลิมชนม์ แหลมทอง",
+   "target_title": "พ.ต.อ.เฉลิมชนม์ แหลมทอง",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/เฉลิมชนม์ แหลมทอง",
+   "target_title": "เฉลิมชนม์ แหลมทอง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "target_title": "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261231-tourist-02.svg"
+}

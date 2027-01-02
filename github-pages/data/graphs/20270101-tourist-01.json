@@ -1,0 +1,70 @@
+{
+ "case_id": "20270101-tourist-01",
+ "title": "คืนปีใหม่จังหวัดท่องเที่ยว: พลุระเบิดหาดกะรนภูเก็ตดับ 1 เจ็บ 1 · เชียงใหม่ยึดโคมลอย 880 ดวง · บางละมุงสกัดชายต่างชาติคลั่ง",
+ "generated_at": "2027-01-02T08:52:31.882Z",
+ "node_count": 11,
+ "edge_count": 10,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.แม่ออน",
+   "target_title": "สภ.แม่ออน",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.บางละมุง",
+   "target_title": "สภ.บางละมุง",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ตร.",
+   "target_title": "ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ภูเก็ต",
+   "target_title": "ภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/หาดกะรน",
+   "target_title": "หาดกะรน",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เชียงใหม่",
+   "target_title": "เชียงใหม่",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ชลบุรี",
+   "target_title": "ชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/บางละมุง",
+   "target_title": "บางละมุง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "target_title": "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20270102-public-01",
+   "target_title": "ผู้ว่าฯ เชียงใหม่เตือนโทษปล่อยโคมลอยเสี่ยงไฟป่าฤดูแล้ง สั่งดำเนินคดีเคร่งครัด พร้อมความคืบหน้าเหตุพลุระเบิดหาดกะรน",
+   "direction": "in"
+  }
+ ],
+ "svg": "graphs/20270101-tourist-01.svg"
+}

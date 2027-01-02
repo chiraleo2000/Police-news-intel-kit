@@ -1,7 +1,7 @@
 {
  "case_id": "20261221-cyber-01",
  "title": "ThaiCERT เตือนช่องโหว่ Ping Identity PingAM (CVE-2026-133146, CVSS 9.8) ถูกเพิ่มในบัญชีช่องโหว่ที่ถูกโจมตีจริงของ CISA เสี่ยงผู้โจมตีสวมสิทธิ์ระดับสูงผ่านระบบลงทะเบียนด้วยตนเอง",
- "generated_at": "2026-12-21T06:07:31.552Z",
+ "generated_at": "2027-01-02T08:47:47.712Z",
  "node_count": 6,
  "edge_count": 5,
  "relations": [
@@ -24,15 +24,15 @@
    "direction": "out"
   },
   {
-   "label": "ติดตามจาก",
-   "target_id": "20_Cases/20261205-cyber-18",
-   "target_title": "CISA เพิ่มช่องโหว่ Ping Identity PingIDM และ Azure API Management 3 รายการในบัญชีที่ถูกโจมตีจริง หนึ่งรายการถูกใช้โจมตีบริษัทพลังงานในนอร์เวย์",
-   "direction": "out"
-  },
-  {
    "label": "ประเภท",
    "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
    "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261205-cyber-18",
+   "target_title": "CISA เพิ่มช่องโหว่ Ping Identity PingIDM และ Azure API Management 3 รายการในบัญชีที่ถูกโจมตีจริง หนึ่งรายการถูกใช้โจมตีบริษัทพลังงานในนอร์เวย์",
    "direction": "out"
   }
  ],

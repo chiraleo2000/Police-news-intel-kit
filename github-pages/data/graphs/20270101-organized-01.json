@@ -1,0 +1,40 @@
+{
+ "case_id": "20270101-organized-01",
+ "title": "สภ.เมืองชัยภูมิ จับหญิงวัย 25 ปี ยิงปืนแบลงค์กันขึ้นฟ้าฉลองปีใหม่แล้วโพสต์โซเชียล ยึดปืน 9 มม. พร้อมกระสุน 2 นัด",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองชัยภูมิ",
+   "target_title": "สภ.เมืองชัยภูมิ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ชัยภูมิ",
+   "target_title": "ชัยภูมิ",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/ธนภัทร เพชรอรุณ",
+   "target_title": "ธนภัทร เพชรอรุณ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/ฉลอง",
+   "target_title": "ฉลอง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "target_title": "คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20270101-organized-01.svg"
+}

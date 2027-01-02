@@ -1,0 +1,70 @@
+{
+ "case_id": "20261229-police-02",
+ "title": "ปิดรับสมัคร ก.ตร. ผู้ทรงคุณวุฒิ พบอดีตนายพลตำรวจยื่นชิงเก้าอี้รวม 23 ราย",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 11,
+ "edge_count": 10,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ตร.",
+   "target_title": "ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/กรุงเทพมหานคร",
+   "target_title": "กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/มนู เมฆหมอก",
+   "target_title": "มนู เมฆหมอก",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/วินัย ทองสอง",
+   "target_title": "วินัย ทองสอง",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/รุ่งโรจน์ แสงคร้าม",
+   "target_title": "รุ่งโรจน์ แสงคร้าม",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/สุชาติ ธีระสวัสดิ์",
+   "target_title": "สุชาติ ธีระสวัสดิ์",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/สมพงษ์ ชิงดวง",
+   "target_title": "สมพงษ์ ชิงดวง",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ธนายุตม์ วุฒิจรัสธํารงค์",
+   "target_title": "ธนายุตม์ วุฒิจรัสธํารงค์",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ปิยะ อุทาโย",
+   "target_title": "ปิยะ อุทาโย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "target_title": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261229-police-02.svg"
+}

@@ -1,9 +1,9 @@
 {
  "case_id": "20261230-gamble-02",
  "title": "คณะทำงานสำนักงานการสอบสวน อสส. ประชุมนัดแรกกับ บช.สอท. 29 ธ.ค. 2569 คดีเว็บพนัน Shuffle.com ที่อัยการสูงสุดชี้ขาดเป็นคดีนอกราชอาณาจักร ตำรวจระบุตัวผู้เล่นได้ 92 ราย เตรียมสอบพยาน 3 ปากในเดือนมกราคม 2570",
- "generated_at": "2026-12-30T01:21:31.400Z",
- "node_count": 8,
- "edge_count": 7,
+ "generated_at": "2027-01-02T08:47:47.712Z",
+ "node_count": 9,
+ "edge_count": 8,
  "relations": [
   {
    "label": "แจ้งโดย",
@@ -45,6 +45,12 @@
    "label": "ประเภท",
    "target_id": "40_CrimeTypes/พนันและบ่อนผิดกฎหมาย",
    "target_title": "พนันและบ่อนผิดกฎหมาย",
+   "direction": "out"
+  },
+  {
+   "label": "บัญชี",
+   "target_id": "30_Entities/บัญชี/shuffle.com",
+   "target_title": "shuffle.com",
    "direction": "out"
   }
  ],

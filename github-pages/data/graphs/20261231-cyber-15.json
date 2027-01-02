@@ -1,0 +1,22 @@
+{
+ "case_id": "20261231-cyber-15",
+ "title": "ZeroTier และ Zoho ยืนยันเหตุข้อมูลลูกค้ารั่วไหล แนะสร้างเครือข่ายใหม่และเฝ้าระวังฟิชชิง",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261231-cyber-15.svg"
+}

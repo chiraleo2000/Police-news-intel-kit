@@ -1,0 +1,64 @@
+{
+ "case_id": "20261229-econ-01",
+ "title": "อสส. ชี้ขาดคดีเว็บพนัน Shuffle เป็นคดีนอกราชอาณาจักร ตั้งคณะทำงานร่วมอัยการ-ไซเบอร์ จ่อเชิญผู้ร้องให้ข้อมูลหลังปีใหม่",
+ "generated_at": "2027-01-02T08:52:31.882Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สำนักงานอัยการสูงสุด",
+   "target_title": "สำนักงานอัยการสูงสุด",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บช.สอท.",
+   "target_title": "บช.สอท.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/กรุงเทพมหานคร",
+   "target_title": "กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/นายวัชรินทร์ ภาณุรัตน์",
+   "target_title": "นายวัชรินทร์ ภาณุรัตน์",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/People/พล.ต.ท.ทินกร รังมาตย์",
+   "target_title": "พล.ต.ท.ทินกร รังมาตย์",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ทินกร รังมาตย์",
+   "target_title": "ทินกร รังมาตย์",
+   "direction": "out"
+  },
+  {
+   "label": "บัญชี",
+   "target_id": "30_Entities/บัญชี/shuffle.com",
+   "target_title": "shuffle.com",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/พนันและบ่อนผิดกฎหมาย",
+   "target_title": "พนันและบ่อนผิดกฎหมาย",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261204-gamble-01",
+   "target_title": "อธิบดีอัยการสำนักงานการสอบสวนเสนอ อสส. ชี้ว่าคดีเว็บพนัน Shuffle เป็นคดีนอกราชอาณาจักร ขณะ DSI ยุติการสืบสวนในชั้น DSI และส่งเรื่องให้ตำรวจไซเบอร์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261229-econ-01.svg"
+}

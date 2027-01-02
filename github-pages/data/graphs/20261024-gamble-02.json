@@ -1,14 +1,26 @@
 {
  "case_id": "20261024-gamble-02",
  "title": "ดีเอสไอรวบรวมข้อมูล Shuffle เชื่อมโยง 49 ลูกค้า ธุรกรรมกว่า 100 ล้านบาท",
- "generated_at": "2026-11-09T04:33:32.040Z",
- "node_count": 5,
- "edge_count": 4,
+ "generated_at": "2027-01-02T08:47:47.712Z",
+ "node_count": 6,
+ "edge_count": 5,
  "relations": [
   {
    "label": "สืบสวนโดย",
    "target_id": "30_Entities/Units/ดีเอสไอ",
    "target_title": "ดีเอสไอ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/พนันและบ่อนผิดกฎหมาย",
+   "target_title": "พนันและบ่อนผิดกฎหมาย",
+   "direction": "out"
+  },
+  {
+   "label": "บัญชี",
+   "target_id": "30_Entities/บัญชี/shuffle.com",
+   "target_title": "shuffle.com",
    "direction": "out"
   },
   {
@@ -22,12 +34,6 @@
    "target_id": "20_Cases/20261028-gamble-01",
    "target_title": "รังสิมันต์ โรม เข้าให้ข้อมูลและส่งเอกสารเพิ่ม 25 รายการแก่ DSI กรณีเว็บพนัน Shuffle เชื่อมโยงสามี สส. ขอให้ประสาน ปปง. อายัดทรัพย์ ย้ำเป็นข้อมูลที่ยังต้องพิสูจน์",
    "direction": "in"
-  },
-  {
-   "label": "ประเภท",
-   "target_id": "40_CrimeTypes/พนันและบ่อนผิดกฎหมาย",
-   "target_title": "พนันและบ่อนผิดกฎหมาย",
-   "direction": "out"
   }
  ],
  "svg": "graphs/20261024-gamble-02.svg"

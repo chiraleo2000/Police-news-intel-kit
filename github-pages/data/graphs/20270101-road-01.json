@@ -1,0 +1,88 @@
+{
+ "case_id": "20270101-road-01",
+ "title": "สรุป 3 วันแรกปีใหม่ พ.ศ. 2570 เสียชีวิต 109 ราย เจ็บ 502 ราย จับเมาขับ 662 ราย ขับเร็ว 4.3 หมื่นคดี ย้ำตรวจแอลกอฮอล์นอกด่านได้",
+ "generated_at": "2027-01-02T08:52:31.882Z",
+ "node_count": 14,
+ "edge_count": 13,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตร.",
+   "target_title": "ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/บก.ทล.",
+   "target_title": "บก.ทล.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ศปถ.",
+   "target_title": "ศปถ.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/พระนครศรีอยุธยา",
+   "target_title": "พระนครศรีอยุธยา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.บุญลือ ผดุงถิ่น",
+   "target_title": "พล.ต.ต.บุญลือ ผดุงถิ่น",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.นิธิธร จินตกานนท์",
+   "target_title": "พล.ต.ท.นิธิธร จินตกานนท์",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/People/พล.ต.อ.อิทธิพล อัจฉริยะประดิษฐ์",
+   "target_title": "พล.ต.อ.อิทธิพล อัจฉริยะประดิษฐ์",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/บุญลือ ผดุงถิ่น",
+   "target_title": "บุญลือ ผดุงถิ่น",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/นิธิธร จินตกานนท์",
+   "target_title": "นิธิธร จินตกานนท์",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/อิทธิพล อัจฉริยะประดิษฐ์",
+   "target_title": "อิทธิพล อัจฉริยะประดิษฐ์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ความปลอดภัยทางหลวงและการสกัดจับ",
+   "target_title": "ความปลอดภัยทางหลวงและการสกัดจับ",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261230-road-01",
+   "target_title": "ภ.7 รับมอบอุปกรณ์จราจรนำร่องจาก สสส. 28 ธ.ค. 2569 สำหรับกิจกรรม \"Truck Safety รถบรรทุกปลอดภัย\" ได้แก่ ป้ายระบบตัดคะแนน 104 ป้าย เทปสะท้อนแสง 8,000 แผ่นสำหรับ 8 จังหวัด ป้ายจราจร 30 ชุด และเสื้อสะท้อนแสง 64 ชุด",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20270102-road-01",
+   "target_title": "ศปถ. สรุป 4 วันอันตรายปีใหม่ พ.ศ. 2570 อุบัติเหตุ 762 ครั้ง เสียชีวิตสะสม 165 ราย เจ็บ 710 ราย เชียงรายสูงสุด",
+   "direction": "in"
+  }
+ ],
+ "svg": "graphs/20270101-road-01.svg"
+}

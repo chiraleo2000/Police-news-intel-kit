@@ -1,9 +1,9 @@
 {
  "case_id": "20261030-gamble-01",
  "title": "DSI เตรียมเชิญ ก.ล.ต. ให้ข้อมูลสินทรัพย์ดิจิทัลสัปดาห์หน้า ตรวจเส้นเงินลูกค้าแพลตฟอร์ม Bitkub-Maxbit โยงเว็บพนัน Shuffle เรื่องสืบสวนที่ 148/2569 เชิญพยานแล้วหลายปาก",
- "generated_at": "2026-11-09T04:33:35.668Z",
- "node_count": 9,
- "edge_count": 8,
+ "generated_at": "2027-01-02T08:47:47.712Z",
+ "node_count": 10,
+ "edge_count": 9,
  "relations": [
   {
    "label": "สืบสวนโดย",
@@ -51,6 +51,12 @@
    "label": "ประเภท",
    "target_id": "40_CrimeTypes/พนันและบ่อนผิดกฎหมาย",
    "target_title": "พนันและบ่อนผิดกฎหมาย",
+   "direction": "out"
+  },
+  {
+   "label": "บัญชี",
+   "target_id": "30_Entities/บัญชี/shuffle.com",
+   "target_title": "shuffle.com",
    "direction": "out"
   }
  ],

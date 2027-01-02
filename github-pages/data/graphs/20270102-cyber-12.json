@@ -1,0 +1,16 @@
+{
+ "case_id": "20270102-cyber-12",
+ "title": "สรุปภัยไซเบอร์ต้นปี พ.ศ. 2570: เครือข่าย AI Bittensor ถูกแฮกสูญ 36 ล้านดอลลาร์ พร้อมอัปเดต OpenSSH และแรนซัมแวร์ขับเคลื่อนด้วย AI",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 2,
+ "edge_count": 1,
+ "relations": [
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20270102-cyber-12.svg"
+}

@@ -1,9 +1,9 @@
 {
  "case_id": "20261216-drug-03",
  "title": "บช.ปส. เปิดปฏิบัติการไพรีพินาศ 4 ค้น 13 จุดในสงขลาและเชียงราย ยึดทรัพย์เครือข่ายไอซ์นายหัวหาดใหญ่ 11 รายการ มูลค่าราว 30 ล้านบาท ทั้งที่ดิน เรือ รถบัสสองชั้น และหางรถบรรทุก",
- "generated_at": "2026-12-16T01:29:38.312Z",
- "node_count": 9,
- "edge_count": 8,
+ "generated_at": "2027-01-02T08:47:47.712Z",
+ "node_count": 10,
+ "edge_count": 9,
  "relations": [
   {
    "label": "สั่งการโดย",
@@ -51,6 +51,12 @@
    "label": "ประเภท",
    "target_id": "40_CrimeTypes/ยาเสพติด",
    "target_title": "ยาเสพติด",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/หาดใหญ่",
+   "target_title": "หาดใหญ่",
    "direction": "out"
   }
  ],

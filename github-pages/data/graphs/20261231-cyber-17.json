@@ -1,0 +1,28 @@
+{
+ "case_id": "20261231-cyber-17",
+ "title": "แบรนด์หรูอิตาลี Brunello Cucinelli ถูกขโมยข้อมูลเรียกค่าไถ่ และสหพันธ์ฟุตบอลสเปนถูกโจมตีไซเบอร์",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อิตาลี",
+   "target_title": "อิตาลี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สเปน",
+   "target_title": "สเปน",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261231-cyber-17.svg"
+}

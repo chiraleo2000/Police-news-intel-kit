@@ -1,0 +1,52 @@
+{
+ "case_id": "20261231-police-01",
+ "title": "ตำรวจน้ำเปิดยุทธการ “ปิดล้อมอ่าวไทย” กวาดล้างอาชญากรรม 7 วัน จับกุมรวม 56 คดีรับปีใหม่ พ.ศ. 2570",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.รน.",
+   "target_title": "บก.รน.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สมุทรปราการ",
+   "target_title": "สมุทรปราการ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ่าวไทย",
+   "target_title": "อ่าวไทย",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/People/พล.ต.ต.พรศักดิ์ เลารุจิราลัย",
+   "target_title": "พล.ต.ต.พรศักดิ์ เลารุจิราลัย",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/พรศักดิ์ เลารุจิราลัย",
+   "target_title": "พรศักดิ์ เลารุจิราลัย",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/ผู้ต้องหา/ปิดล้อมอ่าวไทย",
+   "target_title": "ปิดล้อมอ่าวไทย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "target_title": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261231-police-01.svg"
+}

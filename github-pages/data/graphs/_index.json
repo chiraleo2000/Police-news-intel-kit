@@ -1,7 +1,242 @@
 {
- "generated_at": "2026-12-30T06:09:01.713Z",
- "count": 1982,
+ "generated_at": "2027-01-02T08:47:47.712Z",
+ "count": 2029,
  "cases": [
+  {
+   "case_id": "20261229-drug-01",
+   "svg": "graphs/20261229-drug-01.svg",
+   "relations": 6
+  },
+  {
+   "case_id": "20261229-drug-02",
+   "svg": "graphs/20261229-drug-02.svg",
+   "relations": 3
+  },
+  {
+   "case_id": "20261229-econ-01",
+   "svg": "graphs/20261229-econ-01.svg",
+   "relations": 9
+  },
+  {
+   "case_id": "20261229-econ-02",
+   "svg": "graphs/20261229-econ-02.svg",
+   "relations": 9
+  },
+  {
+   "case_id": "20261229-gamble-01",
+   "svg": "graphs/20261229-gamble-01.svg",
+   "relations": 17
+  },
+  {
+   "case_id": "20261229-police-01",
+   "svg": "graphs/20261229-police-01.svg",
+   "relations": 10
+  },
+  {
+   "case_id": "20261229-police-02",
+   "svg": "graphs/20261229-police-02.svg",
+   "relations": 10
+  },
+  {
+   "case_id": "20261229-road-01",
+   "svg": "graphs/20261229-road-01.svg",
+   "relations": 9
+  },
+  {
+   "case_id": "20261229-tourist-01",
+   "svg": "graphs/20261229-tourist-01.svg",
+   "relations": 4
+  },
+  {
+   "case_id": "20261231-corrupt-01",
+   "svg": "graphs/20261231-corrupt-01.svg",
+   "relations": 5
+  },
+  {
+   "case_id": "20261231-cyber-11",
+   "svg": "graphs/20261231-cyber-11.svg",
+   "relations": 5
+  },
+  {
+   "case_id": "20261231-cyber-12",
+   "svg": "graphs/20261231-cyber-12.svg",
+   "relations": 4
+  },
+  {
+   "case_id": "20261231-cyber-13",
+   "svg": "graphs/20261231-cyber-13.svg",
+   "relations": 1
+  },
+  {
+   "case_id": "20261231-cyber-14",
+   "svg": "graphs/20261231-cyber-14.svg",
+   "relations": 5
+  },
+  {
+   "case_id": "20261231-cyber-15",
+   "svg": "graphs/20261231-cyber-15.svg",
+   "relations": 2
+  },
+  {
+   "case_id": "20261231-cyber-16",
+   "svg": "graphs/20261231-cyber-16.svg",
+   "relations": 3
+  },
+  {
+   "case_id": "20261231-cyber-17",
+   "svg": "graphs/20261231-cyber-17.svg",
+   "relations": 3
+  },
+  {
+   "case_id": "20261231-drug-01",
+   "svg": "graphs/20261231-drug-01.svg",
+   "relations": 5
+  },
+  {
+   "case_id": "20261231-gamble-01",
+   "svg": "graphs/20261231-gamble-01.svg",
+   "relations": 16
+  },
+  {
+   "case_id": "20261231-police-01",
+   "svg": "graphs/20261231-police-01.svg",
+   "relations": 7
+  },
+  {
+   "case_id": "20261231-police-02",
+   "svg": "graphs/20261231-police-02.svg",
+   "relations": 16
+  },
+  {
+   "case_id": "20261231-tourist-01",
+   "svg": "graphs/20261231-tourist-01.svg",
+   "relations": 16
+  },
+  {
+   "case_id": "20261231-tourist-02",
+   "svg": "graphs/20261231-tourist-02.svg",
+   "relations": 9
+  },
+  {
+   "case_id": "20261231-violent-01",
+   "svg": "graphs/20261231-violent-01.svg",
+   "relations": 4
+  },
+  {
+   "case_id": "20261231-violent-02",
+   "svg": "graphs/20261231-violent-02.svg",
+   "relations": 4
+  },
+  {
+   "case_id": "20270101-corrupt-01",
+   "svg": "graphs/20270101-corrupt-01.svg",
+   "relations": 6
+  },
+  {
+   "case_id": "20270101-cyber-01",
+   "svg": "graphs/20270101-cyber-01.svg",
+   "relations": 8
+  },
+  {
+   "case_id": "20270101-cyber-11",
+   "svg": "graphs/20270101-cyber-11.svg",
+   "relations": 4
+  },
+  {
+   "case_id": "20270101-cyber-12",
+   "svg": "graphs/20270101-cyber-12.svg",
+   "relations": 1
+  },
+  {
+   "case_id": "20270101-cyber-13",
+   "svg": "graphs/20270101-cyber-13.svg",
+   "relations": 1
+  },
+  {
+   "case_id": "20270101-cyber-14",
+   "svg": "graphs/20270101-cyber-14.svg",
+   "relations": 1
+  },
+  {
+   "case_id": "20270101-cyber-15",
+   "svg": "graphs/20270101-cyber-15.svg",
+   "relations": 4
+  },
+  {
+   "case_id": "20270101-drug-01",
+   "svg": "graphs/20270101-drug-01.svg",
+   "relations": 5
+  },
+  {
+   "case_id": "20270101-econ-01",
+   "svg": "graphs/20270101-econ-01.svg",
+   "relations": 5
+  },
+  {
+   "case_id": "20270101-gamble-01",
+   "svg": "graphs/20270101-gamble-01.svg",
+   "relations": 11
+  },
+  {
+   "case_id": "20270101-organized-01",
+   "svg": "graphs/20270101-organized-01.svg",
+   "relations": 5
+  },
+  {
+   "case_id": "20270101-public-01",
+   "svg": "graphs/20270101-public-01.svg",
+   "relations": 3
+  },
+  {
+   "case_id": "20270101-road-01",
+   "svg": "graphs/20270101-road-01.svg",
+   "relations": 13
+  },
+  {
+   "case_id": "20270101-tourist-01",
+   "svg": "graphs/20270101-tourist-01.svg",
+   "relations": 10
+  },
+  {
+   "case_id": "20270102-corrupt-01",
+   "svg": "graphs/20270102-corrupt-01.svg",
+   "relations": 4
+  },
+  {
+   "case_id": "20270102-cyber-01",
+   "svg": "graphs/20270102-cyber-01.svg",
+   "relations": 10
+  },
+  {
+   "case_id": "20270102-cyber-11",
+   "svg": "graphs/20270102-cyber-11.svg",
+   "relations": 2
+  },
+  {
+   "case_id": "20270102-cyber-12",
+   "svg": "graphs/20270102-cyber-12.svg",
+   "relations": 1
+  },
+  {
+   "case_id": "20270102-gamble-01",
+   "svg": "graphs/20270102-gamble-01.svg",
+   "relations": 8
+  },
+  {
+   "case_id": "20270102-property-01",
+   "svg": "graphs/20270102-property-01.svg",
+   "relations": 8
+  },
+  {
+   "case_id": "20270102-public-01",
+   "svg": "graphs/20270102-public-01.svg",
+   "relations": 7
+  },
+  {
+   "case_id": "20270102-road-01",
+   "svg": "graphs/20270102-road-01.svg",
+   "relations": 7
+  },
   {
    "case_id": "20261022-consumer-chiangmai-matcha-customs",
    "svg": "graphs/20261022-consumer-chiangmai-matcha-customs.svg",
@@ -55,7 +290,7 @@
   {
    "case_id": "20261022-drug-hatyai-etomidate",
    "svg": "graphs/20261022-drug-hatyai-etomidate.svg",
-   "relations": 8
+   "relations": 9
   },
   {
    "case_id": "20261022-drug-phetchaburi-ice",
@@ -90,7 +325,7 @@
   {
    "case_id": "20261022-gamble-dsi-shuffle",
    "svg": "graphs/20261022-gamble-dsi-shuffle.svg",
-   "relations": 4
+   "relations": 5
   },
   {
    "case_id": "20261022-gamble-sattahip-resort",
@@ -295,7 +530,7 @@
   {
    "case_id": "20261023-drug-03",
    "svg": "graphs/20261023-drug-03.svg",
-   "relations": 6
+   "relations": 7
   },
   {
    "case_id": "20261023-drug-04",
@@ -455,7 +690,7 @@
   {
    "case_id": "20261023-property-02",
    "svg": "graphs/20261023-property-02.svg",
-   "relations": 5
+   "relations": 6
   },
   {
    "case_id": "20261023-public-01",
@@ -590,7 +825,7 @@
   {
    "case_id": "20261024-gamble-02",
    "svg": "graphs/20261024-gamble-02.svg",
-   "relations": 4
+   "relations": 5
   },
   {
    "case_id": "20261024-gamble-03",
@@ -700,7 +935,7 @@
   {
    "case_id": "20261025-drug-01",
    "svg": "graphs/20261025-drug-01.svg",
-   "relations": 11
+   "relations": 12
   },
   {
    "case_id": "20261025-drug-02",
@@ -760,7 +995,7 @@
   {
    "case_id": "20261025-police-02",
    "svg": "graphs/20261025-police-02.svg",
-   "relations": 8
+   "relations": 9
   },
   {
    "case_id": "20261025-property-01",
@@ -1385,7 +1620,7 @@
   {
    "case_id": "20261030-gamble-01",
    "svg": "graphs/20261030-gamble-01.svg",
-   "relations": 8
+   "relations": 9
   },
   {
    "case_id": "20261030-human-01",
@@ -1780,7 +2015,7 @@
   {
    "case_id": "20261103-cyber-line-01",
    "svg": "graphs/20261103-cyber-line-01.svg",
-   "relations": 8
+   "relations": 9
   },
   {
    "case_id": "20261103-cyber-line-02",
@@ -1800,7 +2035,7 @@
   {
    "case_id": "20261103-econ-01",
    "svg": "graphs/20261103-econ-01.svg",
-   "relations": 8
+   "relations": 9
   },
   {
    "case_id": "20261103-econ-02",
@@ -1950,7 +2185,7 @@
   {
    "case_id": "20261104-gamble-01",
    "svg": "graphs/20261104-gamble-01.svg",
-   "relations": 5
+   "relations": 6
   },
   {
    "case_id": "20261104-human-01",
@@ -2230,7 +2465,7 @@
   {
    "case_id": "20261106-gamble-01",
    "svg": "graphs/20261106-gamble-01.svg",
-   "relations": 8
+   "relations": 9
   },
   {
    "case_id": "20261106-gamble-02",
@@ -2425,7 +2660,7 @@
   {
    "case_id": "20261108-cyber-02",
    "svg": "graphs/20261108-cyber-02.svg",
-   "relations": 8
+   "relations": 9
   },
   {
    "case_id": "20261108-cyber-03",
@@ -2720,7 +2955,7 @@
   {
    "case_id": "20261110-cyber-09",
    "svg": "graphs/20261110-cyber-09.svg",
-   "relations": 5
+   "relations": 6
   },
   {
    "case_id": "20261110-drug-01",
@@ -2770,7 +3005,7 @@
   {
    "case_id": "20261110-gamble-01",
    "svg": "graphs/20261110-gamble-01.svg",
-   "relations": 8
+   "relations": 9
   },
   {
    "case_id": "20261110-organized-01",
@@ -3095,7 +3330,7 @@
   {
    "case_id": "20261112-transnat-01",
    "svg": "graphs/20261112-transnat-01.svg",
-   "relations": 6
+   "relations": 7
   },
   {
    "case_id": "20261112-violent-01",
@@ -3560,7 +3795,7 @@
   {
    "case_id": "20261116-gamble-03",
    "svg": "graphs/20261116-gamble-03.svg",
-   "relations": 4
+   "relations": 5
   },
   {
    "case_id": "20261116-human-01",
@@ -4275,7 +4510,7 @@
   {
    "case_id": "20261121-cyber-06",
    "svg": "graphs/20261121-cyber-06.svg",
-   "relations": 6
+   "relations": 7
   },
   {
    "case_id": "20261121-cyber-07",
@@ -4400,7 +4635,7 @@
   {
    "case_id": "20261121-organized-01",
    "svg": "graphs/20261121-organized-01.svg",
-   "relations": 6
+   "relations": 7
   },
   {
    "case_id": "20261121-police-01",
@@ -4445,7 +4680,7 @@
   {
    "case_id": "20261122-cyber-01",
    "svg": "graphs/20261122-cyber-01.svg",
-   "relations": 6
+   "relations": 7
   },
   {
    "case_id": "20261122-cyber-02",
@@ -4945,7 +5180,7 @@
   {
    "case_id": "20261125-econ-01",
    "svg": "graphs/20261125-econ-01.svg",
-   "relations": 4
+   "relations": 5
   },
   {
    "case_id": "20261125-econ-02",
@@ -5860,7 +6095,7 @@
   {
    "case_id": "20261201-drug-01",
    "svg": "graphs/20261201-drug-01.svg",
-   "relations": 4
+   "relations": 5
   },
   {
    "case_id": "20261201-drug-02",
@@ -6155,7 +6390,7 @@
   {
    "case_id": "20261203-tourist-01",
    "svg": "graphs/20261203-tourist-01.svg",
-   "relations": 8
+   "relations": 9
   },
   {
    "case_id": "20261203-tourist-02",
@@ -6305,7 +6540,7 @@
   {
    "case_id": "20261204-gamble-01",
    "svg": "graphs/20261204-gamble-01.svg",
-   "relations": 9
+   "relations": 10
   },
   {
    "case_id": "20261204-human-01",
@@ -6590,7 +6825,7 @@
   {
    "case_id": "20261206-tourist-01",
    "svg": "graphs/20261206-tourist-01.svg",
-   "relations": 12
+   "relations": 13
   },
   {
    "case_id": "20261206-tourist-02",
@@ -6995,7 +7230,7 @@
   {
    "case_id": "20261209-gamble-01",
    "svg": "graphs/20261209-gamble-01.svg",
-   "relations": 6
+   "relations": 7
   },
   {
    "case_id": "20261209-police-01",
@@ -7010,7 +7245,7 @@
   {
    "case_id": "20261209-property-02",
    "svg": "graphs/20261209-property-02.svg",
-   "relations": 6
+   "relations": 7
   },
   {
    "case_id": "20261209-tourist-01",
@@ -7110,7 +7345,7 @@
   {
    "case_id": "20261210-drug-04",
    "svg": "graphs/20261210-drug-04.svg",
-   "relations": 4
+   "relations": 5
   },
   {
    "case_id": "20261210-econ-01",
@@ -7125,7 +7360,7 @@
   {
    "case_id": "20261210-econ-03",
    "svg": "graphs/20261210-econ-03.svg",
-   "relations": 12
+   "relations": 13
   },
   {
    "case_id": "20261210-econ-04",
@@ -7145,7 +7380,7 @@
   {
    "case_id": "20261210-police-01",
    "svg": "graphs/20261210-police-01.svg",
-   "relations": 10
+   "relations": 11
   },
   {
    "case_id": "20261210-property-01",
@@ -7930,7 +8165,7 @@
   {
    "case_id": "20261216-drug-03",
    "svg": "graphs/20261216-drug-03.svg",
-   "relations": 8
+   "relations": 9
   },
   {
    "case_id": "20261216-drug-04",
@@ -7955,7 +8190,7 @@
   {
    "case_id": "20261216-gamble-02",
    "svg": "graphs/20261216-gamble-02.svg",
-   "relations": 6
+   "relations": 7
   },
   {
    "case_id": "20261216-gamble-03",
@@ -8030,7 +8265,7 @@
   {
    "case_id": "20261217-consumer-01",
    "svg": "graphs/20261217-consumer-01.svg",
-   "relations": 5
+   "relations": 6
   },
   {
    "case_id": "20261217-consumer-02",
@@ -8720,7 +8955,7 @@
   {
    "case_id": "20261222-gamble-02",
    "svg": "graphs/20261222-gamble-02.svg",
-   "relations": 5
+   "relations": 6
   },
   {
    "case_id": "20261222-human-01",
@@ -9220,7 +9455,7 @@
   {
    "case_id": "20261225-human-02",
    "svg": "graphs/20261225-human-02.svg",
-   "relations": 9
+   "relations": 10
   },
   {
    "case_id": "20261225-human-03",
@@ -9345,7 +9580,7 @@
   {
    "case_id": "20261226-drug-01",
    "svg": "graphs/20261226-drug-01.svg",
-   "relations": 9
+   "relations": 10
   },
   {
    "case_id": "20261226-drug-02",
@@ -9370,7 +9605,7 @@
   {
    "case_id": "20261226-gamble-01",
    "svg": "graphs/20261226-gamble-01.svg",
-   "relations": 7
+   "relations": 8
   },
   {
    "case_id": "20261226-gamble-02",
@@ -9695,7 +9930,7 @@
   {
    "case_id": "20261228-violent-01",
    "svg": "graphs/20261228-violent-01.svg",
-   "relations": 8
+   "relations": 9
   },
   {
    "case_id": "20261228-violent-02",
@@ -9850,12 +10085,12 @@
   {
    "case_id": "20261230-gamble-01",
    "svg": "graphs/20261230-gamble-01.svg",
-   "relations": 11
+   "relations": 12
   },
   {
    "case_id": "20261230-gamble-02",
    "svg": "graphs/20261230-gamble-02.svg",
-   "relations": 7
+   "relations": 8
   },
   {
    "case_id": "20261230-human-01",
@@ -9895,12 +10130,12 @@
   {
    "case_id": "20261230-road-01",
    "svg": "graphs/20261230-road-01.svg",
-   "relations": 5
+   "relations": 6
   },
   {
    "case_id": "20261230-transnat-01",
    "svg": "graphs/20261230-transnat-01.svg",
-   "relations": 6
+   "relations": 7
   },
   {
    "case_id": "20261230-transnat-02",

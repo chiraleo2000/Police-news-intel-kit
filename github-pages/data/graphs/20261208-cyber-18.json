@@ -1,7 +1,7 @@
 {
  "case_id": "20261208-cyber-18",
  "title": "แฮกเกอร์สร้างคลังโค้ด GitHub ปลอมแอบอ้างแอป Windows กว่า 480 รายการ ล่อให้รันคำสั่ง PowerShell แบบ ClickFix ติดมัลแวร์ขโมยข้อมูล",
- "generated_at": "2026-12-08T06:10:11.664Z",
+ "generated_at": "2027-01-02T08:47:47.712Z",
  "node_count": 5,
  "edge_count": 4,
  "relations": [
@@ -18,15 +18,15 @@
    "direction": "out"
   },
   {
-   "label": "เกี่ยวข้องกับ",
-   "target_id": "20_Cases/20261204-cyber-18",
-   "target_title": "Apiiro พบเซิร์ฟเวอร์ MCP ปลอมบน GitHub แฝงมัลแวร์ขโมยข้อมูลและสลับที่อยู่คริปโตในคลิปบอร์ด เมื่อเอเจนต์ AI สั่งรัน",
-   "direction": "out"
-  },
-  {
    "label": "ประเภท",
    "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
    "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261204-cyber-18",
+   "target_title": "Apiiro พบเซิร์ฟเวอร์ MCP ปลอมบน GitHub แฝงมัลแวร์ขโมยข้อมูลและสลับที่อยู่คริปโตในคลิปบอร์ด เมื่อเอเจนต์ AI สั่งรัน",
    "direction": "out"
   }
  ],

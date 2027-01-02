@@ -1,0 +1,52 @@
+{
+ "case_id": "20270102-road-01",
+ "title": "ศปถ. สรุป 4 วันอันตรายปีใหม่ พ.ศ. 2570 อุบัติเหตุ 762 ครั้ง เสียชีวิตสะสม 165 ราย เจ็บ 710 ราย เชียงรายสูงสุด",
+ "generated_at": "2027-01-02T08:52:31.882Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ศปถ.",
+   "target_title": "ศปถ.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ตร.",
+   "target_title": "ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เชียงราย",
+   "target_title": "เชียงราย",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.อ.อิทธิพล อัจฉริยะประดิษฐ์",
+   "target_title": "พล.ต.อ.อิทธิพล อัจฉริยะประดิษฐ์",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/อิทธิพล อัจฉริยะประดิษฐ์",
+   "target_title": "อิทธิพล อัจฉริยะประดิษฐ์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ความปลอดภัยทางหลวงและการสกัดจับ",
+   "target_title": "ความปลอดภัยทางหลวงและการสกัดจับ",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20270101-road-01",
+   "target_title": "สรุป 3 วันแรกปีใหม่ พ.ศ. 2570 เสียชีวิต 109 ราย เจ็บ 502 ราย จับเมาขับ 662 ราย ขับเร็ว 4.3 หมื่นคดี ย้ำตรวจแอลกอฮอล์นอกด่านได้",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20270102-road-01.svg"
+}

@@ -1,0 +1,32 @@
+{
+ "baseline": "ok",
+ "window_days": 7,
+ "days_available": 7,
+ "note": "เปรียบเทียบค่าเฉลี่ยย้อนหลัง 7 วัน (surge = วันนี้ ≥3 เรื่อง และสูงกว่าค่าเฉลี่ย ≥50%)",
+ "by_crime_type": [
+  {
+   "type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "today": 2,
+   "avg_prev_7d": 1.71,
+   "delta_pct": 16.7,
+   "surge": false
+  }
+ ],
+ "by_mo": [
+  {
+   "mo": "มัลแวร์/แอปดูดเงิน",
+   "today": 1,
+   "avg_prev_7d": 0.0,
+   "delta_pct": null,
+   "surge": false
+  },
+  {
+   "mo": "หลอกลงทุนคริปโต/สินทรัพย์ดิจิทัล",
+   "today": 1,
+   "avg_prev_7d": 0.14,
+   "delta_pct": 600.0,
+   "surge": false
+  }
+ ],
+ "by_province": []
+}

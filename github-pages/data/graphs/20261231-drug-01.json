@@ -1,0 +1,40 @@
+{
+ "case_id": "20261231-drug-01",
+ "title": "สภ.เมืองสระบุรี ไล่จับผู้ต้องหาค้ายาบ้า ยึดของกลาง 2,002 เม็ดและรถกระบะ เตรียมขยายผลเอเย่นต์รายใหญ่",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองสระบุรี",
+   "target_title": "สภ.เมืองสระบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สระบุรี",
+   "target_title": "สระบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/นายสุทธิรักษ์ วัดฮวด",
+   "target_title": "นายสุทธิรักษ์ วัดฮวด",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/ศักดิ์ชัย ไกรวีระเดชาชัย",
+   "target_title": "ศักดิ์ชัย ไกรวีระเดชาชัย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261231-drug-01.svg"
+}

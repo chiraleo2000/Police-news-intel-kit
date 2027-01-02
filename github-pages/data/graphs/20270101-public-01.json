@@ -1,0 +1,28 @@
+{
+ "case_id": "20270101-public-01",
+ "title": "วัยรุ่นโยนวัตถุระเบิดประทัดยักษ์ใส่รถพยาบาล รพ.เชียรใหญ่ ขณะส่งผู้ป่วยหนักคืนปีใหม่ โชคดีปลอดภัยทุกชีวิต",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ตร.",
+   "target_title": "ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/นครศรีธรรมราช",
+   "target_title": "นครศรีธรรมราช",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ความสงบเรียบร้อยและความมั่นคงภายใน",
+   "target_title": "ความสงบเรียบร้อยและความมั่นคงภายใน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20270101-public-01.svg"
+}

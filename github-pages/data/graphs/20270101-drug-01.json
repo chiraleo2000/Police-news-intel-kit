@@ -1,0 +1,40 @@
+{
+ "case_id": "20270101-drug-01",
+ "title": "สืบสุราษฎร์ธานี ตรวจยึดยาบ้า 100,000 เม็ดซุกกล่องพัสดุเอกชน วางแผนล่อจับแต่ไร้เงาคนมารับ",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองสุราษฎร์ธานี",
+   "target_title": "สภ.เมืองสุราษฎร์ธานี",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.ขุนทะเล",
+   "target_title": "สภ.ขุนทะเล",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สุราษฎร์ธานี",
+   "target_title": "สุราษฎร์ธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ชุมพล คุ้มภิรมย์",
+   "target_title": "ชุมพล คุ้มภิรมย์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20270101-drug-01.svg"
+}

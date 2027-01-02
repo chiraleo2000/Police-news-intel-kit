@@ -1,0 +1,22 @@
+{
+ "case_id": "20270102-cyber-11",
+ "title": "เตือนภัยชุดโจมตี “d0wnp0ur” เจาะ iPhone iOS 27 ผ่านเว็บไซต์ที่ถูกแฮกแบบไม่ต้องโต้ตอบ แนะรีบอัปเดต iOS 27.3.1",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ประเทศไทย",
+   "target_title": "ประเทศไทย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20270102-cyber-11.svg"
+}

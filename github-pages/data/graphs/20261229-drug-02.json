@@ -1,0 +1,28 @@
+{
+ "case_id": "20261229-drug-02",
+ "title": "ป.ป.ส. ย้ำเกณฑ์ “1 เม็ดคือผู้ค้า” เตรียมความพร้อม 6 ด้านรับกฎกระทรวงใหม่ พ.ศ. 2570",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ป.ป.ส.",
+   "target_title": "ป.ป.ส.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/น.ส.ขวัญกมล ศรีชัยวรรณ",
+   "target_title": "น.ส.ขวัญกมล ศรีชัยวรรณ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261229-drug-02.svg"
+}

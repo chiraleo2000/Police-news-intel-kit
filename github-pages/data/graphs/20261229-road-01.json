@@ -1,0 +1,64 @@
+{
+ "case_id": "20261229-road-01",
+ "title": "ตร. ชี้แจงอำนาจตั้งด่านจราจรย้ำไม่บังคับจ่ายค่าปรับหน้าด่าน พร้อมดูแลสวัสดิการ ร.ต.อ. เสียชีวิตจากเหตุรถชนด่าน",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ตร.",
+   "target_title": "ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/Units/สน.บางนา",
+   "target_title": "สน.บางนา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/กรุงเทพมหานคร",
+   "target_title": "กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.นิธิธร จินตกานนท์",
+   "target_title": "พล.ต.ท.นิธิธร จินตกานนท์",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/People/พล.ต.อ.สำราญ นวลมา",
+   "target_title": "พล.ต.อ.สำราญ นวลมา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/นิธิธร จินตกานนท์",
+   "target_title": "นิธิธร จินตกานนท์",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/สำราญ นวลมา",
+   "target_title": "สำราญ นวลมา",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/ธารณ ภิรมจิตรเจริญ",
+   "target_title": "ธารณ ภิรมจิตรเจริญ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ความปลอดภัยทางหลวงและการสกัดจับ",
+   "target_title": "ความปลอดภัยทางหลวงและการสกัดจับ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261229-road-01.svg"
+}

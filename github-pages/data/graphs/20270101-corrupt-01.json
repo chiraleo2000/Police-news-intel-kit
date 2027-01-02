@@ -1,0 +1,46 @@
+{
+ "case_id": "20270101-corrupt-01",
+ "title": "สภ.เมืองพัทลุง สกัดจับ ส.ต.อ. สังกัด สภ.คลองแดน ขับรถควบคุมผู้ต้องหาชน จยย. ชาวบ้านแล้วหนี ตรวจพบสารเสพติด",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองพัทลุง",
+   "target_title": "สภ.เมืองพัทลุง",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/Units/สภ.คลองแดน",
+   "target_title": "สภ.คลองแดน",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/พัทลุง",
+   "target_title": "พัทลุง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สงขลา",
+   "target_title": "สงขลา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/สังกัด สภ",
+   "target_title": "สังกัด สภ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ",
+   "target_title": "ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20270101-corrupt-01.svg"
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "20261118-human-line-01",
+ "title": "20261118-human-line-01",
+ "generated_at": "2027-01-02T08:47:47.712Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/เจริญพงษ์ ขันติโล",
+   "target_title": "เจริญพงษ์ ขันติโล",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/สรธรรศจ์ เอี่ยมละออ",
+   "target_title": "สรธรรศจ์ เอี่ยมละออ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/หาดใหญ่",
+   "target_title": "หาดใหญ่",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261118-human-line-01.svg"
+}

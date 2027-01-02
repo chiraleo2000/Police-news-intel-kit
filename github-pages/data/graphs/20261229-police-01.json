@@ -1,0 +1,70 @@
+{
+ "case_id": "20261229-police-01",
+ "title": "บช.น. ระดมตำรวจเกือบหมื่นนายคุม 174 จุดเคานต์ดาวน์ทั่วกรุงฯ จัด 2,000 นายดูแลเซ็นทรัลเวิลด์",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 11,
+ "edge_count": 10,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.น.",
+   "target_title": "บช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สน.บางซื่อ",
+   "target_title": "สน.บางซื่อ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/กรุงเทพมหานคร",
+   "target_title": "กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ราชประสงค์",
+   "target_title": "ราชประสงค์",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/หมอชิต 2",
+   "target_title": "หมอชิต 2",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/People/พล.ต.ท.สยาม บุญสม",
+   "target_title": "พล.ต.ท.สยาม บุญสม",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/สยาม บุญสม",
+   "target_title": "สยาม บุญสม",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/ธวัชเกียรติ จินดาควรสนอง",
+   "target_title": "ธวัชเกียรติ จินดาควรสนอง",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ขณะเดียวกัน สน",
+   "target_title": "ขณะเดียวกัน สน",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "target_title": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261229-police-01.svg"
+}

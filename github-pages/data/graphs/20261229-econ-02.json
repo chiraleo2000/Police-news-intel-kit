@@ -1,0 +1,64 @@
+{
+ "case_id": "20261229-econ-02",
+ "title": "กก.1 บก.สส.สตม. รวบหญิงจีนวัย 49 ปี ย่านพระราม 9 หนีหมายจับคดีใช้ข้อมูลภายในซื้อขายหลักทรัพย์ เสียหายกว่า 200 ล้านบาท",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.",
+   "target_title": "ตม.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/กรุงเทพมหานคร",
+   "target_title": "กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ห้วยขวาง",
+   "target_title": "ห้วยขวาง",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/People/พล.ต.ท.นพศิลป์ พูลสวัสดิ์",
+   "target_title": "พล.ต.ท.นพศิลป์ พูลสวัสดิ์",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/People/พล.ต.ต.สราวุธ คนใหญ่",
+   "target_title": "พล.ต.ต.สราวุธ คนใหญ่",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/เจตน์สฤษฎิ์ จำนงนิตย์",
+   "target_title": "เจตน์สฤษฎิ์ จำนงนิตย์",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/สราวุธ คนใหญ่",
+   "target_title": "สราวุธ คนใหญ่",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/นพศิลป์ พูลสวัสดิ์",
+   "target_title": "นพศิลป์ พูลสวัสดิ์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "target_title": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261229-econ-02.svg"
+}

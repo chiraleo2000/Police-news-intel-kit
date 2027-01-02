@@ -1,0 +1,590 @@
+{
+ "date": "2027-01-01",
+ "date_th": "1 มกราคม พ.ศ. 2570",
+ "span_th": "28 ธ.ค. พ.ศ. 2569 - 2 ม.ค. พ.ศ. 2570",
+ "status": "partial",
+ "generated_at": "2027-01-02T12:10:39+07:00",
+ "registry_file": "server/config/registry/crime.json",
+ "registry_attempt_targets": 66,
+ "chrome_unavailable": true,
+ "chrome_note": "ใช้ HTTP + Playwright (system Edge) + domain-restricted web search ครบทุกแถว registry แทน Claude in Chrome extension",
+ "stats": {
+  "total": 9,
+  "direct": 2,
+  "indirect": 7,
+  "priority_A": 2,
+  "priority_B": 6,
+  "priority_C": 1,
+  "alerts": 3,
+  "official_confirmed": 2,
+  "by_crime_type": {
+   "ยาเสพติด": 1,
+   "ความปลอดภัยทางหลวงและการสกัดจับ": 1,
+   "พนันและบ่อนผิดกฎหมาย": 1,
+   "อาชญากรรมไซเบอร์และออนไลน์": 1,
+   "คดีเศรษฐกิจ การเงิน และฟอกเงิน": 1,
+   "คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ": 1,
+   "ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ": 1,
+   "ความสงบเรียบร้อยและความมั่นคงภายใน": 1,
+   "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ": 1
+  },
+  "total_loss_thb": 105800,
+  "total_seized_value_thb": 0,
+  "total_arrested": 61202
+ },
+ "posts_published": 9,
+ "no_news_today": [
+  "A:royalthaipolice",
+  "A:ccid1",
+  "A:cib",
+  "A:csd",
+  "A:idmb",
+  "A:highway",
+  "A:ecd",
+  "A:cppd",
+  "A:atpd",
+  "A:pct",
+  "A:tcsd",
+  "A:immigration",
+  "A:metro",
+  "A:phak1",
+  "A:phak2",
+  "A:phak3",
+  "A:phak4",
+  "A:phak5",
+  "A:phak6",
+  "A:phak7",
+  "A:phak8",
+  "A:phak9",
+  "A:border_patrol",
+  "B:ONCB",
+  "B:AMLO",
+  "B:MDES",
+  "B:ThaiPoliceOnline",
+  "B:SEC",
+  "B:NACC",
+  "B:PACC",
+  "B:OCPB",
+  "C:28_dailynews",
+  "C:33_amarintv",
+  "C:35_ch7",
+  "D:47_thairath_en",
+  "D:52_interpol",
+  "D:53_unodc",
+  "D:55_reuters"
+ ],
+ "source_health": {
+  "A:royalthaipolice": {
+   "status": "ok_no_news",
+   "url": "https://www.royalthaipolice.go.th/th",
+   "tool": "http",
+   "result": "200 listing 6 links; 0 in-window articles (pass=3)",
+   "in_window_link_count": 0
+  },
+  "A:ccid1": {
+   "status": "stale",
+   "url": "https://ccid1.ccib.go.th/",
+   "tool": "http",
+   "result": "200 listing 12 links; 0 in-window articles (pass=0)",
+   "in_window_link_count": 0
+  },
+  "A:cib": {
+   "status": "stale",
+   "url": "https://www.cib.go.th/news?category=general",
+   "tool": "http",
+   "result": "200 listing 6 links; 0 in-window articles (pass=0)",
+   "in_window_link_count": 0
+  },
+  "A:csd": {
+   "status": "blocked",
+   "url": "https://csd.go.th/",
+   "tool": "http",
+   "result": "status=503 ()",
+   "in_window_link_count": 0
+  },
+  "A:idmb": {
+   "status": "ok_no_news",
+   "url": "site:metro.police.go.th สืบนครบาล แถลงจับกุม",
+   "tool": "search",
+   "result": "domain-restricted web search executed for 28 ธ.ค. 2569 - 2 ม.ค. 2570; no standalone in-window permalink",
+   "in_window_link_count": 0
+  },
+  "A:highway": {
+   "status": "ok_no_news",
+   "url": "site:police.go.th ตำรวจทางหลวง สกัดจับ ประชาสัมพันธ์",
+   "tool": "search",
+   "result": "domain-restricted web search executed for 28 ธ.ค. 2569 - 2 ม.ค. 2570; no standalone in-window permalink",
+   "in_window_link_count": 0
+  },
+  "A:ecd": {
+   "status": "ok_no_news",
+   "url": "site:police.go.th ปอศ. แถลง เศรษฐกิจ",
+   "tool": "search",
+   "result": "domain-restricted web search executed for 28 ธ.ค. 2569 - 2 ม.ค. 2570; no standalone in-window permalink",
+   "in_window_link_count": 0
+  },
+  "A:cppd": {
+   "status": "ok_no_news",
+   "url": "site:police.go.th ปคบ. แถลง สินค้าปลอม",
+   "tool": "search",
+   "result": "domain-restricted web search executed for 28 ธ.ค. 2569 - 2 ม.ค. 2570; no standalone in-window permalink",
+   "in_window_link_count": 0
+  },
+  "A:atpd": {
+   "status": "ok_no_news",
+   "url": "https://humantrafficking.police.go.th/",
+   "tool": "http",
+   "result": "200 listing 25 links; 0 in-window articles (pass=3)",
+   "in_window_link_count": 0
+  },
+  "A:tourist_police": {
+   "status": "ok_with_news",
+   "url": "https://www.touristpolice.go.th/tpb-news",
+   "tool": "http",
+   "result": "200 listing 48 links; 6 in-window articles passed",
+   "in_window_link_count": 6
+  },
+  "A:pct": {
+   "status": "ok_no_news",
+   "url": "site:police.go.th ศูนย์ PCT แถลง อาชญากรรมเทคโนโลยี",
+   "tool": "search",
+   "result": "domain-restricted web search executed for 28 ธ.ค. 2569 - 2 ม.ค. 2570; no standalone in-window permalink",
+   "in_window_link_count": 0
+  },
+  "A:tcsd": {
+   "status": "ok_no_news",
+   "url": "site:police.go.th ปอท. แถลง หลักฐานดิจิทัล",
+   "tool": "search",
+   "result": "domain-restricted web search executed for 28 ธ.ค. 2569 - 2 ม.ค. 2570; no standalone in-window permalink",
+   "in_window_link_count": 0
+  },
+  "A:immigration": {
+   "status": "stale",
+   "url": "https://www.immigration.go.th/",
+   "tool": "http",
+   "result": "200 listing 63 links; 0 in-window articles (pass=0)",
+   "in_window_link_count": 0
+  },
+  "A:cops_magazine": {
+   "status": "ok_with_news",
+   "url": "https://www.cops-magazine.com/",
+   "tool": "http",
+   "result": "200 listing 196 links; 17 in-window articles passed",
+   "in_window_link_count": 17
+  },
+  "A:metro": {
+   "status": "stale",
+   "url": "https://metro.police.go.th/",
+   "tool": "rendered",
+   "result": "200 listing 70 links; 0 in-window articles (pass=0)",
+   "in_window_link_count": 0
+  },
+  "A:phak1": {
+   "status": "ok_no_news",
+   "url": "site:police.go.th ภ.1 แถลงจับกุม",
+   "tool": "search",
+   "result": "domain-restricted web search executed for 28 ธ.ค. 2569 - 2 ม.ค. 2570; no standalone in-window permalink",
+   "in_window_link_count": 0
+  },
+  "A:phak2": {
+   "status": "ok_no_news",
+   "url": "site:police.go.th ภ.2 แถลงจับกุม",
+   "tool": "search",
+   "result": "domain-restricted web search executed for 28 ธ.ค. 2569 - 2 ม.ค. 2570; no standalone in-window permalink",
+   "in_window_link_count": 0
+  },
+  "A:phak3": {
+   "status": "ok_no_news",
+   "url": "site:police.go.th ภ.3 แถลงจับกุม",
+   "tool": "search",
+   "result": "domain-restricted web search executed for 28 ธ.ค. 2569 - 2 ม.ค. 2570; no standalone in-window permalink",
+   "in_window_link_count": 0
+  },
+  "A:phak4": {
+   "status": "ok_no_news",
+   "url": "site:police.go.th ภ.4 แถลงจับกุม",
+   "tool": "search",
+   "result": "domain-restricted web search executed for 28 ธ.ค. 2569 - 2 ม.ค. 2570; no standalone in-window permalink",
+   "in_window_link_count": 0
+  },
+  "A:phak5": {
+   "status": "ok_no_news",
+   "url": "site:police.go.th ภ.5 แถลงจับกุม",
+   "tool": "search",
+   "result": "domain-restricted web search executed for 28 ธ.ค. 2569 - 2 ม.ค. 2570; no standalone in-window permalink",
+   "in_window_link_count": 0
+  },
+  "A:phak6": {
+   "status": "ok_no_news",
+   "url": "site:police.go.th ภ.6 แถลงจับกุม",
+   "tool": "search",
+   "result": "domain-restricted web search executed for 28 ธ.ค. 2569 - 2 ม.ค. 2570; no standalone in-window permalink",
+   "in_window_link_count": 0
+  },
+  "A:phak7": {
+   "status": "ok_no_news",
+   "url": "site:police.go.th ภ.7 แถลงจับกุม",
+   "tool": "search",
+   "result": "domain-restricted web search executed for 28 ธ.ค. 2569 - 2 ม.ค. 2570; no standalone in-window permalink",
+   "in_window_link_count": 0
+  },
+  "A:phak8": {
+   "status": "ok_no_news",
+   "url": "site:police.go.th ภ.8 แถลงจับกุม",
+   "tool": "search",
+   "result": "domain-restricted web search executed for 28 ธ.ค. 2569 - 2 ม.ค. 2570; no standalone in-window permalink",
+   "in_window_link_count": 0
+  },
+  "A:phak9": {
+   "status": "ok_no_news",
+   "url": "site:police.go.th ภ.9 แถลงจับกุม",
+   "tool": "search",
+   "result": "domain-restricted web search executed for 28 ธ.ค. 2569 - 2 ม.ค. 2570; no standalone in-window permalink",
+   "in_window_link_count": 0
+  },
+  "A:border_patrol": {
+   "status": "ok_no_news",
+   "url": "site:police.go.th ตชด. แถลงจับกุม",
+   "tool": "search",
+   "result": "domain-restricted web search executed for 28 ธ.ค. 2569 - 2 ม.ค. 2570; no standalone in-window permalink",
+   "in_window_link_count": 0
+  },
+  "B:DSI": {
+   "status": "ok_with_news",
+   "url": "https://www.dsi.go.th/th/Type/Mission-News",
+   "tool": "http",
+   "result": "200 listing 75 links; 3 in-window articles passed",
+   "in_window_link_count": 3
+  },
+  "B:ONCB": {
+   "status": "blocked",
+   "url": "https://www.oncb.go.th/",
+   "tool": "rendered",
+   "result": "blocked (http_403) — not bypassed; checked via domain search",
+   "in_window_link_count": 0
+  },
+  "B:AMLO": {
+   "status": "parser_failed",
+   "url": "https://www.amlo.go.th/",
+   "tool": "http",
+   "result": "HTTP 200 0 extracted links (JS/empty/splash)",
+   "in_window_link_count": 0
+  },
+  "B:OAG": {
+   "status": "ok_with_news",
+   "url": "https://www.ago.go.th/",
+   "tool": "http",
+   "result": "200 listing 71 links; 4 in-window articles passed",
+   "in_window_link_count": 4
+  },
+  "B:Corrections": {
+   "status": "ok_with_news",
+   "url": "https://main.correct.go.th/",
+   "tool": "http",
+   "result": "200 listing 90 links; 8 in-window articles passed",
+   "in_window_link_count": 8
+  },
+  "B:MDES": {
+   "status": "ok_no_news",
+   "url": "https://www.mdes.go.th/news",
+   "tool": "http",
+   "result": "200 listing 72 links; 0 in-window articles (pass=6)",
+   "in_window_link_count": 0
+  },
+  "B:ThaiPoliceOnline": {
+   "status": "parser_failed",
+   "url": "https://www.thaipoliceonline.go.th/",
+   "tool": "http",
+   "result": "HTTP 200 0 extracted links (JS/empty/splash)",
+   "in_window_link_count": 0
+  },
+  "B:ThaiCERT": {
+   "status": "ok_with_news",
+   "url": "https://www.thaicert.or.th/",
+   "tool": "http",
+   "result": "200 listing 54 links; 6 in-window articles passed",
+   "in_window_link_count": 6
+  },
+  "B:SEC": {
+   "status": "blocked",
+   "url": "https://www.sec.or.th/",
+   "tool": "rendered",
+   "result": "blocked (captcha/challenge) — not bypassed; checked via domain search",
+   "in_window_link_count": 0
+  },
+  "B:NACC": {
+   "status": "blocked",
+   "url": "https://www.nacc.go.th",
+   "tool": "rendered",
+   "result": "blocked (captcha/challenge) — not bypassed; checked via domain search",
+   "in_window_link_count": 0
+  },
+  "B:PACC": {
+   "status": "ok_no_news",
+   "url": "https://www.pacc.go.th/home1",
+   "tool": "http",
+   "result": "200 listing 62 links; 0 in-window articles (pass=5)",
+   "in_window_link_count": 0
+  },
+  "B:OCPB": {
+   "status": "stale",
+   "url": "https://www.ocpb.go.th/intro.php",
+   "tool": "rendered",
+   "result": "200 listing 1 links; 0 in-window articles (pass=0)",
+   "in_window_link_count": 0
+  },
+  "C:27_thairath": {
+   "status": "ok_with_news",
+   "url": "https://www.thairath.co.th/news/crime",
+   "tool": "http",
+   "result": "200 listing 46 links; 21 in-window articles passed",
+   "in_window_link_count": 21
+  },
+  "C:28_dailynews": {
+   "status": "stale",
+   "url": "https://www.dailynews.co.th/crime/",
+   "tool": "rendered",
+   "result": "200 listing 148 links; 0 in-window articles (pass=0)",
+   "in_window_link_count": 0
+  },
+  "C:29_mgr": {
+   "status": "ok_with_news",
+   "url": "https://mgronline.com/crime",
+   "tool": "http",
+   "result": "200 listing 117 links; 22 in-window articles passed",
+   "in_window_link_count": 22
+  },
+  "C:30_matichon": {
+   "status": "ok_with_news",
+   "url": "https://www.matichon.co.th/local/crime",
+   "tool": "http",
+   "result": "200 listing 67 links; 45 in-window articles passed",
+   "in_window_link_count": 45
+  },
+  "C:31_khaosod": {
+   "status": "ok_with_news",
+   "url": "https://www.khaosod.co.th/crime",
+   "tool": "http",
+   "result": "200 listing 71 links; 45 in-window articles passed",
+   "in_window_link_count": 45
+  },
+  "C:32_thaipbs": {
+   "status": "ok_with_news",
+   "url": "https://www.thaipbs.or.th/news/categories/crime",
+   "tool": "http",
+   "result": "200 listing 94 links; 17 in-window articles passed",
+   "in_window_link_count": 17
+  },
+  "C:33_amarintv": {
+   "status": "stale",
+   "url": "https://www.amarintv.com/news/crime",
+   "tool": "http",
+   "result": "200 listing 78 links; 0 in-window articles (pass=0)",
+   "in_window_link_count": 0
+  },
+  "C:34_nationtv": {
+   "status": "ok_with_news",
+   "url": "https://www.nationtv.tv/",
+   "tool": "http",
+   "result": "200 listing 29 links; 14 in-window articles passed",
+   "in_window_link_count": 14
+  },
+  "C:35_ch7": {
+   "status": "parser_failed",
+   "url": "https://news.ch7.com/crime",
+   "tool": "http",
+   "result": "HTTP 200 0 extracted links (JS/empty/splash)",
+   "in_window_link_count": 0
+  },
+  "C:36_pptv": {
+   "status": "ok_with_news",
+   "url": "https://www.pptvhd36.com/news/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1",
+   "tool": "http",
+   "result": "200 listing 75 links; 6 in-window articles passed",
+   "in_window_link_count": 6
+  },
+  "C:37_komchad": {
+   "status": "ok_with_news",
+   "url": "https://www.komchadluek.net/crime",
+   "tool": "http",
+   "result": "200 listing 3 links; 4 in-window articles passed",
+   "in_window_link_count": 4
+  },
+  "C:38_isra": {
+   "status": "ok_with_news",
+   "url": "https://www.isranews.org/article/",
+   "tool": "rendered",
+   "result": "200 listing 126 links; 39 in-window articles passed",
+   "in_window_link_count": 39
+  },
+  "C:39_naewna": {
+   "status": "ok_with_news",
+   "url": "https://www.naewna.com/n/",
+   "tool": "http",
+   "result": "200 listing 114 links; 44 in-window articles passed",
+   "in_window_link_count": 44
+  },
+  "C:40_thaipost": {
+   "status": "ok_with_news",
+   "url": "https://www.thaipost.net/",
+   "tool": "http",
+   "result": "200 listing 135 links; 36 in-window articles passed",
+   "in_window_link_count": 36
+  },
+  "C:41_bangkokbiz": {
+   "status": "ok_with_news",
+   "url": "https://www.bangkokbiznews.com/",
+   "tool": "http",
+   "result": "200 listing 10 links; 7 in-window articles passed",
+   "in_window_link_count": 7
+  },
+  "C:42_thaiger_th": {
+   "status": "ok_with_news",
+   "url": "https://thethaiger.com/th/thai-news/",
+   "tool": "http",
+   "result": "200 listing 91 links; 44 in-window articles passed",
+   "in_window_link_count": 44
+  },
+  "D:43_bkkpost": {
+   "status": "ok_with_news",
+   "url": "https://www.bangkokpost.com/thailand/general/",
+   "tool": "http",
+   "result": "200 listing 71 links; 10 in-window articles passed",
+   "in_window_link_count": 10
+  },
+  "D:44_thaiger": {
+   "status": "ok_with_news",
+   "url": "https://thethaiger.com/hot-news/crime",
+   "tool": "http",
+   "result": "200 listing 142 links; 20 in-window articles passed",
+   "in_window_link_count": 20
+  },
+  "D:45_nation": {
+   "status": "ok_with_news",
+   "url": "https://www.nationthailand.com/",
+   "tool": "http",
+   "result": "200 listing 16 links; 13 in-window articles passed",
+   "in_window_link_count": 13
+  },
+  "D:46_khaosodeng": {
+   "status": "ok_with_news",
+   "url": "https://www.khaosodenglish.com/",
+   "tool": "http",
+   "result": "200 listing 106 links; 45 in-window articles passed",
+   "in_window_link_count": 45
+  },
+  "D:47_thairath_en": {
+   "status": "ok_no_news",
+   "url": "https://en.thairath.co.th/news/crime",
+   "tool": "http",
+   "result": "200 listing 21 links; 0 in-window articles (pass=5)",
+   "in_window_link_count": 0
+  },
+  "D:48_pattaya": {
+   "status": "ok_with_news",
+   "url": "https://www.pattayamail.com/",
+   "tool": "http",
+   "result": "200 listing 126 links; 27 in-window articles passed",
+   "in_window_link_count": 27
+  },
+  "D:49_phuketnews": {
+   "status": "ok_with_news",
+   "url": "https://www.thephuketnews.com/",
+   "tool": "http",
+   "result": "200 listing 116 links; 18 in-window articles passed",
+   "in_window_link_count": 18
+  },
+  "D:50_thaipbsworld": {
+   "status": "ok_with_news",
+   "url": "https://www.thaipbsworld.com/",
+   "tool": "http",
+   "result": "200 listing 65 links; 15 in-window articles passed",
+   "in_window_link_count": 15
+  },
+  "D:51_aseannow": {
+   "status": "ok_with_news",
+   "url": "https://aseannow.com/forum/163-thailand-crime-news/",
+   "tool": "http",
+   "result": "404 listing 28 links; 10 in-window articles passed",
+   "in_window_link_count": 10
+  },
+  "D:52_interpol": {
+   "status": "stale",
+   "url": "https://www.interpol.int/en/News-and-Events/News",
+   "tool": "rendered",
+   "result": "200 listing 12 links; 0 in-window articles (pass=0)",
+   "in_window_link_count": 0
+  },
+  "D:53_unodc": {
+   "status": "ok_no_news",
+   "url": "https://www.unodc.org/roseap/",
+   "tool": "http",
+   "result": "200 listing 68 links; 0 in-window articles (pass=21)",
+   "in_window_link_count": 0
+  },
+  "D:54_occrp": {
+   "status": "ok_with_news",
+   "url": "https://www.occrp.org/en",
+   "tool": "http",
+   "result": "200 listing 211 links; 2 in-window articles passed",
+   "in_window_link_count": 2
+  },
+  "D:55_reuters": {
+   "status": "blocked",
+   "url": "https://www.reuters.com/legal/",
+   "tool": "http",
+   "result": "HTTP 401 blocked/paywall",
+   "in_window_link_count": 0
+  }
+ },
+ "registry_issues": [
+  {
+   "key": "A:csd",
+   "url": "https://csd.go.th/",
+   "problem": "status 503",
+   "suggested_action": "verify URL in registry"
+  },
+  {
+   "key": "B:ONCB",
+   "url": "https://www.oncb.go.th/",
+   "problem": "http_403",
+   "suggested_action": "use domain-restricted search"
+  },
+  {
+   "key": "B:AMLO",
+   "url": "https://www.amlo.go.th/",
+   "problem": "0 links extracted",
+   "suggested_action": "requires live Chrome JS rendering"
+  },
+  {
+   "key": "B:ThaiPoliceOnline",
+   "url": "https://www.thaipoliceonline.go.th/",
+   "problem": "0 links extracted",
+   "suggested_action": "requires live Chrome JS rendering"
+  },
+  {
+   "key": "B:SEC",
+   "url": "https://www.sec.or.th/",
+   "problem": "captcha/challenge",
+   "suggested_action": "use domain-restricted search"
+  },
+  {
+   "key": "B:NACC",
+   "url": "https://www.nacc.go.th",
+   "problem": "captcha/challenge",
+   "suggested_action": "use domain-restricted search"
+  },
+  {
+   "key": "C:35_ch7",
+   "url": "https://news.ch7.com/crime",
+   "problem": "0 links extracted",
+   "suggested_action": "requires live Chrome JS rendering"
+  },
+  {
+   "key": "D:55_reuters",
+   "url": "https://www.reuters.com/legal/",
+   "problem": "HTTP 401",
+   "suggested_action": "keep domain search fallback"
+  }
+ ]
+}

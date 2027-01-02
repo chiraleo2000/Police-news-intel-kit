@@ -1,0 +1,70 @@
+{
+ "case_id": "20270102-cyber-01",
+ "title": "บก.สอท.2 จับชายวัย 38 ปี สร้างคลิป AI ตำรวจตั้งด่านแอลกอฮอล์ปลอมยอดวิว 1.1 ล้าน อ้างหวังรายได้จากแพลตฟอร์ม",
+ "generated_at": "2027-01-02T08:52:31.882Z",
+ "node_count": 11,
+ "edge_count": 10,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บช.สอท.",
+   "target_title": "บช.สอท.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ตร.",
+   "target_title": "ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.ศิริวัฒน์ ดีพอ",
+   "target_title": "พล.ต.ต.ศิริวัฒน์ ดีพอ",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/People/พล.ต.ท.ทินกร รังมาตย์",
+   "target_title": "พล.ต.ท.ทินกร รังมาตย์",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/People/พล.ต.อ.สำราญ นวลมา",
+   "target_title": "พล.ต.อ.สำราญ นวลมา",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/ศิริวัฒน์ ดีพอ",
+   "target_title": "ศิริวัฒน์ ดีพอ",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/สำราญ นวลมา",
+   "target_title": "สำราญ นวลมา",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/People/ทินกร รังมาตย์",
+   "target_title": "ทินกร รังมาตย์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20270101-cyber-01",
+   "target_title": "โฆษก ตร. เตือนอย่าหลงเชื่อคลิป AI ปลอมภาพตำรวจตั้งด่านแอลกอฮอล์ทำรถติด ผบ.ตร. สั่งไซเบอร์ล่าต้นตอ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20270102-cyber-01.svg"
+}

@@ -1,0 +1,34 @@
+{
+ "case_id": "20270101-cyber-11",
+ "title": "สภาพัฒน์ชี้ภัยไซเบอร์ติดกลุ่มความเสี่ยงหลักเศรษฐกิจไทย พ.ศ. 2570 พร้อม 5 เทรนด์เทคโนโลยีไทยยุค AI Agent",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สภาพัฒน์",
+   "target_title": "สภาพัฒน์",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ประเทศไทย",
+   "target_title": "ประเทศไทย",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/นายดนุชา พิชยนันท์",
+   "target_title": "นายดนุชา พิชยนันท์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20270101-cyber-11.svg"
+}

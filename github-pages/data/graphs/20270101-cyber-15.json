@@ -1,0 +1,34 @@
+{
+ "case_id": "20270101-cyber-15",
+ "title": "CISA สั่งหน่วยงานกลางสหรัฐฯ แพตช์ช่องโหว่ HaloPSA (CVE-2026-160777) ภายใน 3 ม.ค. พ.ศ. 2570 หลังพบโจมตีจริง",
+ "generated_at": "2027-01-02T08:47:47.712Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/CISA",
+   "target_title": "CISA",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "unresolved:20_Cases/20261229-cyber-18",
+   "target_title": "20_Cases/20261229-cyber-18",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20270101-cyber-15.svg"
+}

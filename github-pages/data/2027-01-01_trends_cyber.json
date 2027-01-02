@@ -1,0 +1,17 @@
+{
+ "baseline": "ok",
+ "window_days": 7,
+ "days_available": 7,
+ "note": "เปรียบเทียบค่าเฉลี่ยย้อนหลัง 7 วัน (surge = วันนี้ ≥3 เรื่อง และสูงกว่าค่าเฉลี่ย ≥50%)",
+ "by_crime_type": [
+  {
+   "type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "today": 5,
+   "avg_prev_7d": 2.0,
+   "delta_pct": 150.0,
+   "surge": true
+  }
+ ],
+ "by_mo": [],
+ "by_province": []
+}

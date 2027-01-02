@@ -1,0 +1,44 @@
+{
+ "alerts": [
+  {
+   "id": "20270101-cyber-12",
+   "title": "Foxit ยืนยัน Admin Console ถูกเจาะ เตือนผู้ใช้ Microsoft Entra เร่งเพิกถอน App Secrets",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "actions_public": [
+    "N/A",
+    "N/A"
+   ],
+   "impersonation": false
+  },
+  {
+   "id": "20270101-cyber-13",
+   "title": "Zapier เปิดเผยเหตุข้อมูลรั่วไหล เผยข้อมูลลูกค้าและอาจกระทบ API Keys กับ Access Tokens",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "actions_public": [
+    "N/A",
+    "N/A"
+   ],
+   "impersonation": false
+  },
+  {
+   "id": "20270101-cyber-14",
+   "title": "ประเด็นความปลอดภัย AI: Anthropic รับแชร์ชื่อแชต Claude ให้ผู้ให้บริการกันโกงนาน 2.5 ปี และ AI Agent ของ ProjectDiscovery หลุดพุชโค้ดอันตราย",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "actions_public": [
+    "หลีกเลี่ยงการใส่ข้อมูลลับ ข้อมูลส่วนบุคคล หรือคำสั่งสำคัญในชื่อห้องแชตหรือโปรเจกต์ของเครื่องมือ AI"
+   ],
+   "impersonation": false
+  },
+  {
+   "id": "20270101-cyber-15",
+   "title": "CISA สั่งหน่วยงานกลางสหรัฐฯ แพตช์ช่องโหว่ HaloPSA (CVE-2026-160777) ภายใน 3 ม.ค. พ.ศ. 2570 หลังพบโจมตีจริง",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "actions_public": [
+    "N/A",
+    "N/A"
+   ],
+   "impersonation": false
+  }
+ ],
+ "impersonation": []
+}

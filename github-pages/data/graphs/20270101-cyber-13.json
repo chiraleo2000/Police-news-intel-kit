@@ -1,0 +1,16 @@
+{
+ "case_id": "20270101-cyber-13",
+ "title": "Zapier เปิดเผยเหตุข้อมูลรั่วไหล เผยข้อมูลลูกค้าและอาจกระทบ API Keys กับ Access Tokens",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 2,
+ "edge_count": 1,
+ "relations": [
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20270101-cyber-13.svg"
+}

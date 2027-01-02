@@ -1,0 +1,106 @@
+{
+ "case_id": "20261231-gamble-01",
+ "title": "รวบ “พลอยลดา” ภรรยาจิมมี่ที่สุราษฎร์ธานี เจ้าตัวปฏิเสธทุกข้อหา ตร.เร่งล่า 4 แอดมินเว็บพนัน USABET",
+ "generated_at": "2027-01-02T08:52:31.882Z",
+ "node_count": 17,
+ "edge_count": 16,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ทล.",
+   "target_title": "บก.ทล.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บช.สอท.",
+   "target_title": "บช.สอท.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บก.ปอศ.",
+   "target_title": "บก.ปอศ.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ปปง.",
+   "target_title": "ปปง.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สุราษฎร์ธานี",
+   "target_title": "สุราษฎร์ธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ประจวบคีรีขันธ์",
+   "target_title": "ประจวบคีรีขันธ์",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/กรุงเทพมหานคร",
+   "target_title": "กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.รุทธพล เนาวรัตน์",
+   "target_title": "พล.ต.ท.รุทธพล เนาวรัตน์",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/น.ส.พลอยลดา พิทักษ์ชัยภูวเดช",
+   "target_title": "น.ส.พลอยลดา พิทักษ์ชัยภูวเดช",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/นายธานี มั่งมี (จิมมี่)",
+   "target_title": "นายธานี มั่งมี (จิมมี่)",
+   "direction": "out"
+  },
+  {
+   "label": "เป้าหมายเครือข่าย",
+   "target_id": "30_Entities/Projects/เครือข่ายมูลนิธิกันจอมพลัง-USABET",
+   "target_title": "เครือข่ายมูลนิธิกันจอมพลัง-USABET",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/รุทธพล เนาวรัตน์",
+   "target_title": "รุทธพล เนาวรัตน์",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/ผู้ต้องหา/พลอยลดา",
+   "target_title": "พลอยลดา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/พนันและบ่อนผิดกฎหมาย",
+   "target_title": "พนันและบ่อนผิดกฎหมาย",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261230-gamble-01",
+   "target_title": "ศาลอาญายกคำร้องขอประกัน \"เจ๊แหม่ม\" ผู้ต้องหาคดีเครือข่ายเว็บพนัน USABET 29 ธ.ค. 2569 ส่งตัวคุมขังทัณฑสถานหญิงกลางพร้อมผู้ต้องหาหญิงอีกราย ขณะ บก.สอท.1 ค้นบ้านพักที่ศรีราชา ยึดตู้เซฟ สมุดบัญชี 3 เล่ม และเงินกัมพูชา 19,000 เรียล",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20270101-gamble-01",
+   "target_title": "ไซเบอร์สอบเข้ม “พลอยลดา” 8 ชม. พบเส้นเงินโอนตรงกว่า 28 ล้านบาท จ่อเรียกแม่ “กัน จอมพลัง” แจงปม 7 ล้านบาท",
+   "direction": "in"
+  }
+ ],
+ "svg": "graphs/20261231-gamble-01.svg"
+}

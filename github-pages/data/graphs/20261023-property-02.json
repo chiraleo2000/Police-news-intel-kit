@@ -1,9 +1,9 @@
 {
  "case_id": "20261023-property-02",
  "title": "สืบ สน.ห้วยขวาง จับชายวัย 47 ตามหมายจับ คดีย่องลักไอแพดในห้องพัก พบมีประวัติหลายคดี",
- "generated_at": "2026-11-09T04:33:31.436Z",
- "node_count": 6,
- "edge_count": 5,
+ "generated_at": "2027-01-02T08:47:47.712Z",
+ "node_count": 7,
+ "edge_count": 6,
  "relations": [
   {
    "label": "จับโดย",
@@ -33,6 +33,12 @@
    "label": "ประเภท",
    "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
    "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ห้วยขวาง",
+   "target_title": "ห้วยขวาง",
    "direction": "out"
   }
  ],

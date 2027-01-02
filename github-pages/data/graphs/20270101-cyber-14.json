@@ -1,0 +1,16 @@
+{
+ "case_id": "20270101-cyber-14",
+ "title": "ประเด็นความปลอดภัย AI: Anthropic รับแชร์ชื่อแชต Claude ให้ผู้ให้บริการกันโกงนาน 2.5 ปี และ AI Agent ของ ProjectDiscovery หลุดพุชโค้ดอันตราย",
+ "generated_at": "2027-01-02T05:11:09.667Z",
+ "node_count": 2,
+ "edge_count": 1,
+ "relations": [
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20270101-cyber-14.svg"
+}

@@ -1,0 +1,52 @@
+{
+ "case_id": "20270102-public-01",
+ "title": "ผู้ว่าฯ เชียงใหม่เตือนโทษปล่อยโคมลอยเสี่ยงไฟป่าฤดูแล้ง สั่งดำเนินคดีเคร่งครัด พร้อมความคืบหน้าเหตุพลุระเบิดหาดกะรน",
+ "generated_at": "2027-01-02T08:52:31.882Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ตร.",
+   "target_title": "ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เชียงใหม่",
+   "target_title": "เชียงใหม่",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ภูเก็ต",
+   "target_title": "ภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/หาดกะรน",
+   "target_title": "หาดกะรน",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/นายทศพล เผื่อนอุดม",
+   "target_title": "นายทศพล เผื่อนอุดม",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ความสงบเรียบร้อยและความมั่นคงภายใน",
+   "target_title": "ความสงบเรียบร้อยและความมั่นคงภายใน",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20270101-tourist-01",
+   "target_title": "คืนปีใหม่จังหวัดท่องเที่ยว: พลุระเบิดหาดกะรนภูเก็ตดับ 1 เจ็บ 1 · เชียงใหม่ยึดโคมลอย 880 ดวง · บางละมุงสกัดชายต่างชาติคลั่ง",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20270102-public-01.svg"
+}
